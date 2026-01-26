@@ -1,0 +1,7956 @@
+{
+  "version": "1.0.0",
+  "buildId": "build_1769433225778_596744",
+  "mapHash": "1960615fc7176d3feb24bcc161bb0bafecdb7f29d71e0561535a9b0ba3968e22",
+  "generated": 1769433225946,
+  "projectId": "frontend-web",
+  "nodeCount": 484,
+  "entries": {
+    "zylo-c417ceee069d": {
+      "nodeId": "zylo-c417ceee069d",
+      "filePath": "src/app/error.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 7,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 15,
+        "column": 11
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "Error",
+      "capabilities": 247
+    },
+    "zylo-6f78d79b7cc5": {
+      "nodeId": "zylo-6f78d79b7cc5",
+      "filePath": "src/app/error.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 8,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 14,
+        "column": 13
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "Error",
+      "capabilities": 247
+    },
+    "zylo-9078b795800f": {
+      "nodeId": "zylo-9078b795800f",
+      "filePath": "src/app/error.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 9,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 9,
+        "column": 72
+      },
+      "kind": "text",
+      "tagName": "h1",
+      "componentName": "Error",
+      "capabilities": 282
+    },
+    "zylo-378d7e6f0e3f": {
+      "nodeId": "zylo-378d7e6f0e3f",
+      "filePath": "src/app/error.tsx",
+      "astPathIndex": 3,
+      "locStart": {
+        "line": 10,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 10,
+        "column": 86
+      },
+      "kind": "text",
+      "tagName": "p",
+      "componentName": "Error",
+      "capabilities": 282
+    },
+    "zylo-9703eafca4c9": {
+      "nodeId": "zylo-9703eafca4c9",
+      "filePath": "src/app/error.tsx",
+      "astPathIndex": 4,
+      "locStart": {
+        "line": 11,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 13,
+        "column": 13
+      },
+      "kind": "link",
+      "tagName": "a",
+      "componentName": "Error",
+      "capabilities": 26
+    },
+    "zylo-4f3a8b77bc0b": {
+      "nodeId": "zylo-4f3a8b77bc0b",
+      "filePath": "src/app/global-error.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 12,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 46,
+        "column": 11
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "GlobalError",
+      "capabilities": 247
+    },
+    "zylo-84d752fa9cf2": {
+      "nodeId": "zylo-84d752fa9cf2",
+      "filePath": "src/app/global-error.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 13,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 45,
+        "column": 13
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "GlobalError",
+      "capabilities": 247
+    },
+    "zylo-2273453a8459": {
+      "nodeId": "zylo-2273453a8459",
+      "filePath": "src/app/global-error.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 14,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 16,
+        "column": 14
+      },
+      "kind": "text",
+      "tagName": "h1",
+      "componentName": "GlobalError",
+      "capabilities": 282
+    },
+    "zylo-998ab23a6956": {
+      "nodeId": "zylo-998ab23a6956",
+      "filePath": "src/app/global-error.tsx",
+      "astPathIndex": 3,
+      "locStart": {
+        "line": 17,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 19,
+        "column": 13
+      },
+      "kind": "text",
+      "tagName": "p",
+      "componentName": "GlobalError",
+      "capabilities": 282
+    },
+    "zylo-6a92c86fc027": {
+      "nodeId": "zylo-6a92c86fc027",
+      "filePath": "src/app/global-error.tsx",
+      "astPathIndex": 4,
+      "locStart": {
+        "line": 20,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 33,
+        "column": 15
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "GlobalError",
+      "capabilities": 247
+    },
+    "zylo-e3bf7d8dd186": {
+      "nodeId": "zylo-e3bf7d8dd186",
+      "filePath": "src/app/global-error.tsx",
+      "astPathIndex": 5,
+      "locStart": {
+        "line": 21,
+        "column": 11
+      },
+      "locEnd": {
+        "line": 26,
+        "column": 20
+      },
+      "kind": "button",
+      "tagName": "button",
+      "componentName": "GlobalError",
+      "capabilities": 126
+    },
+    "zylo-85681fa30d46": {
+      "nodeId": "zylo-85681fa30d46",
+      "filePath": "src/app/global-error.tsx",
+      "astPathIndex": 6,
+      "locStart": {
+        "line": 27,
+        "column": 11
+      },
+      "locEnd": {
+        "line": 32,
+        "column": 20
+      },
+      "kind": "button",
+      "tagName": "button",
+      "componentName": "GlobalError",
+      "capabilities": 126
+    },
+    "zylo-105be8690483": {
+      "nodeId": "zylo-105be8690483",
+      "filePath": "src/app/global-error.tsx",
+      "astPathIndex": 7,
+      "locStart": {
+        "line": 35,
+        "column": 11
+      },
+      "locEnd": {
+        "line": 43,
+        "column": 21
+      },
+      "kind": "container",
+      "tagName": "details",
+      "componentName": "GlobalError",
+      "capabilities": 247
+    },
+    "zylo-a280ac09a152": {
+      "nodeId": "zylo-a280ac09a152",
+      "filePath": "src/app/global-error.tsx",
+      "astPathIndex": 8,
+      "locStart": {
+        "line": 36,
+        "column": 13
+      },
+      "locEnd": {
+        "line": 38,
+        "column": 23
+      },
+      "kind": "container",
+      "tagName": "summary",
+      "componentName": "GlobalError",
+      "capabilities": 247
+    },
+    "zylo-7ec2a1267d70": {
+      "nodeId": "zylo-7ec2a1267d70",
+      "filePath": "src/app/global-error.tsx",
+      "astPathIndex": 9,
+      "locStart": {
+        "line": 39,
+        "column": 13
+      },
+      "locEnd": {
+        "line": 42,
+        "column": 19
+      },
+      "kind": "text",
+      "tagName": "pre",
+      "componentName": "GlobalError",
+      "capabilities": 282
+    },
+    "zylo-9097450982f0": {
+      "nodeId": "zylo-9097450982f0",
+      "filePath": "src/app/layout.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 31,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 53,
+        "column": 12
+      },
+      "kind": "container",
+      "tagName": "html",
+      "componentName": "RootLayout",
+      "capabilities": 247
+    },
+    "zylo-42d6f3541cab": {
+      "nodeId": "zylo-42d6f3541cab",
+      "filePath": "src/app/layout.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 32,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 34,
+        "column": 14
+      },
+      "kind": "container",
+      "tagName": "head",
+      "componentName": "RootLayout",
+      "capabilities": 247
+    },
+    "zylo-f00f504d8883": {
+      "nodeId": "zylo-f00f504d8883",
+      "filePath": "src/app/layout.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 35,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 52,
+        "column": 14
+      },
+      "kind": "container",
+      "tagName": "body",
+      "componentName": "RootLayout",
+      "capabilities": 247
+    },
+    "zylo-b0014c4a61b9": {
+      "nodeId": "zylo-b0014c4a61b9",
+      "filePath": "src/app/layout.tsx",
+      "astPathIndex": 3,
+      "locStart": {
+        "line": 38,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 51,
+        "column": 25
+      },
+      "kind": "container",
+      "tagName": "QueryProvider",
+      "componentName": "RootLayout",
+      "capabilities": 247
+    },
+    "zylo-345f9033fec3": {
+      "nodeId": "zylo-345f9033fec3",
+      "filePath": "src/app/layout.tsx",
+      "astPathIndex": 4,
+      "locStart": {
+        "line": 39,
+        "column": 11
+      },
+      "locEnd": {
+        "line": 50,
+        "column": 27
+      },
+      "kind": "container",
+      "tagName": "ThemeProvider",
+      "componentName": "RootLayout",
+      "capabilities": 247
+    },
+    "zylo-f2232a30520f": {
+      "nodeId": "zylo-f2232a30520f",
+      "filePath": "src/app/layout.tsx",
+      "astPathIndex": 5,
+      "locStart": {
+        "line": 45,
+        "column": 13
+      },
+      "locEnd": {
+        "line": 49,
+        "column": 31
+      },
+      "kind": "container",
+      "tagName": "TooltipProvider",
+      "componentName": "RootLayout",
+      "capabilities": 247
+    },
+    "zylo-30ed30079916": {
+      "nodeId": "zylo-30ed30079916",
+      "filePath": "src/app/layout.tsx",
+      "astPathIndex": 6,
+      "locStart": {
+        "line": 47,
+        "column": 15
+      },
+      "locEnd": {
+        "line": 47,
+        "column": 26
+      },
+      "kind": "container",
+      "tagName": "Toaster",
+      "componentName": "RootLayout",
+      "capabilities": 247
+    },
+    "zylo-b0db9dce5b0d": {
+      "nodeId": "zylo-b0db9dce5b0d",
+      "filePath": "src/app/layout.tsx",
+      "astPathIndex": 7,
+      "locStart": {
+        "line": 48,
+        "column": 15
+      },
+      "locEnd": {
+        "line": 48,
+        "column": 25
+      },
+      "kind": "container",
+      "tagName": "Sonner",
+      "componentName": "RootLayout",
+      "capabilities": 247
+    },
+    "zylo-e748afe54d65": {
+      "nodeId": "zylo-e748afe54d65",
+      "filePath": "src/app/loading.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 3,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 7,
+        "column": 11
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "Loading",
+      "capabilities": 247
+    },
+    "zylo-9b0099028f9a": {
+      "nodeId": "zylo-9b0099028f9a",
+      "filePath": "src/app/loading.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 4,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 6,
+        "column": 13
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "Loading",
+      "capabilities": 247
+    },
+    "zylo-1ad155dc5bcc": {
+      "nodeId": "zylo-1ad155dc5bcc",
+      "filePath": "src/app/loading.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 5,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 5,
+        "column": 46
+      },
+      "kind": "text",
+      "tagName": "p",
+      "componentName": "Loading",
+      "capabilities": 282
+    },
+    "zylo-66f5d927224f": {
+      "nodeId": "zylo-66f5d927224f",
+      "filePath": "src/app/not-found.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 15,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 50,
+        "column": 11
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "NotFound",
+      "capabilities": 247
+    },
+    "zylo-3c0ac62d7009": {
+      "nodeId": "zylo-3c0ac62d7009",
+      "filePath": "src/app/not-found.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 16,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 49,
+        "column": 13
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "NotFound",
+      "capabilities": 247
+    },
+    "zylo-9b0f7531bd22": {
+      "nodeId": "zylo-9b0f7531bd22",
+      "filePath": "src/app/not-found.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 18,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 18,
+        "column": 82
+      },
+      "kind": "text",
+      "tagName": "h1",
+      "componentName": "NotFound",
+      "capabilities": 282
+    },
+    "zylo-c475e4e115e6": {
+      "nodeId": "zylo-c475e4e115e6",
+      "filePath": "src/app/not-found.tsx",
+      "astPathIndex": 3,
+      "locStart": {
+        "line": 21,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 21,
+        "column": 83
+      },
+      "kind": "text",
+      "tagName": "h2",
+      "componentName": "NotFound",
+      "capabilities": 282
+    },
+    "zylo-3a6ccb4002e0": {
+      "nodeId": "zylo-3a6ccb4002e0",
+      "filePath": "src/app/not-found.tsx",
+      "astPathIndex": 4,
+      "locStart": {
+        "line": 24,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 26,
+        "column": 13
+      },
+      "kind": "text",
+      "tagName": "p",
+      "componentName": "NotFound",
+      "capabilities": 282
+    },
+    "zylo-f49b20088b78": {
+      "nodeId": "zylo-f49b20088b78",
+      "filePath": "src/app/not-found.tsx",
+      "astPathIndex": 5,
+      "locStart": {
+        "line": 29,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 43,
+        "column": 15
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "NotFound",
+      "capabilities": 247
+    },
+    "zylo-9e9123552352": {
+      "nodeId": "zylo-9e9123552352",
+      "filePath": "src/app/not-found.tsx",
+      "astPathIndex": 6,
+      "locStart": {
+        "line": 30,
+        "column": 11
+      },
+      "locEnd": {
+        "line": 35,
+        "column": 20
+      },
+      "kind": "container",
+      "tagName": "Button",
+      "componentName": "NotFound",
+      "capabilities": 247
+    },
+    "zylo-c04be2543150": {
+      "nodeId": "zylo-c04be2543150",
+      "filePath": "src/app/not-found.tsx",
+      "astPathIndex": 7,
+      "locStart": {
+        "line": 31,
+        "column": 13
+      },
+      "locEnd": {
+        "line": 34,
+        "column": 20
+      },
+      "kind": "link",
+      "tagName": "Link",
+      "componentName": "NotFound",
+      "capabilities": 26
+    },
+    "zylo-9a05f5f4d870": {
+      "nodeId": "zylo-9a05f5f4d870",
+      "filePath": "src/app/not-found.tsx",
+      "astPathIndex": 8,
+      "locStart": {
+        "line": 32,
+        "column": 15
+      },
+      "locEnd": {
+        "line": 32,
+        "column": 48
+      },
+      "kind": "icon",
+      "tagName": "Home",
+      "componentName": "NotFound",
+      "capabilities": 86
+    },
+    "zylo-8af480c1f75b": {
+      "nodeId": "zylo-8af480c1f75b",
+      "filePath": "src/app/not-found.tsx",
+      "astPathIndex": 9,
+      "locStart": {
+        "line": 37,
+        "column": 11
+      },
+      "locEnd": {
+        "line": 42,
+        "column": 20
+      },
+      "kind": "container",
+      "tagName": "Button",
+      "componentName": "NotFound",
+      "capabilities": 247
+    },
+    "zylo-ca7071abd93f": {
+      "nodeId": "zylo-ca7071abd93f",
+      "filePath": "src/app/not-found.tsx",
+      "astPathIndex": 10,
+      "locStart": {
+        "line": 38,
+        "column": 13
+      },
+      "locEnd": {
+        "line": 41,
+        "column": 20
+      },
+      "kind": "link",
+      "tagName": "Link",
+      "componentName": "NotFound",
+      "capabilities": 26
+    },
+    "zylo-a5eed0ee3c47": {
+      "nodeId": "zylo-a5eed0ee3c47",
+      "filePath": "src/app/not-found.tsx",
+      "astPathIndex": 11,
+      "locStart": {
+        "line": 39,
+        "column": 15
+      },
+      "locEnd": {
+        "line": 39,
+        "column": 53
+      },
+      "kind": "icon",
+      "tagName": "ArrowLeft",
+      "componentName": "NotFound",
+      "capabilities": 86
+    },
+    "zylo-9dd1773527b3": {
+      "nodeId": "zylo-9dd1773527b3",
+      "filePath": "src/app/not-found.tsx",
+      "astPathIndex": 12,
+      "locStart": {
+        "line": 46,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 48,
+        "column": 13
+      },
+      "kind": "text",
+      "tagName": "p",
+      "componentName": "NotFound",
+      "capabilities": 282
+    },
+    "zylo-fffd062e154b": {
+      "nodeId": "zylo-fffd062e154b",
+      "filePath": "src/app/page.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 16,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 92,
+        "column": 11
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "RootPage",
+      "capabilities": 247
+    },
+    "zylo-b3dcfc8b8c7d": {
+      "nodeId": "zylo-b3dcfc8b8c7d",
+      "filePath": "src/app/page.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 18,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 91,
+        "column": 17
+      },
+      "kind": "container",
+      "tagName": "section",
+      "componentName": "RootPage",
+      "capabilities": 247
+    },
+    "zylo-bfdba2c216ee": {
+      "nodeId": "zylo-bfdba2c216ee",
+      "filePath": "src/app/page.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 19,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 39,
+        "column": 15
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "RootPage",
+      "capabilities": 247
+    },
+    "zylo-0fc06df73a97": {
+      "nodeId": "zylo-0fc06df73a97",
+      "filePath": "src/app/page.tsx",
+      "astPathIndex": 3,
+      "locStart": {
+        "line": 20,
+        "column": 11
+      },
+      "locEnd": {
+        "line": 22,
+        "column": 16
+      },
+      "kind": "text",
+      "tagName": "h1",
+      "componentName": "RootPage",
+      "capabilities": 282
+    },
+    "zylo-c9d7ed400b2d": {
+      "nodeId": "zylo-c9d7ed400b2d",
+      "filePath": "src/app/page.tsx",
+      "astPathIndex": 4,
+      "locStart": {
+        "line": 23,
+        "column": 11
+      },
+      "locEnd": {
+        "line": 25,
+        "column": 15
+      },
+      "kind": "text",
+      "tagName": "p",
+      "componentName": "RootPage",
+      "capabilities": 282
+    },
+    "zylo-a2890d17554c": {
+      "nodeId": "zylo-a2890d17554c",
+      "filePath": "src/app/page.tsx",
+      "astPathIndex": 5,
+      "locStart": {
+        "line": 27,
+        "column": 11
+      },
+      "locEnd": {
+        "line": 38,
+        "column": 17
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "RootPage",
+      "capabilities": 247
+    },
+    "zylo-a2de46b4741e": {
+      "nodeId": "zylo-a2de46b4741e",
+      "filePath": "src/app/page.tsx",
+      "astPathIndex": 6,
+      "locStart": {
+        "line": 28,
+        "column": 13
+      },
+      "locEnd": {
+        "line": 32,
+        "column": 22
+      },
+      "kind": "container",
+      "tagName": "Button",
+      "componentName": "RootPage",
+      "capabilities": 247
+    },
+    "zylo-6e3b03a0bff8": {
+      "nodeId": "zylo-6e3b03a0bff8",
+      "filePath": "src/app/page.tsx",
+      "astPathIndex": 7,
+      "locStart": {
+        "line": 29,
+        "column": 15
+      },
+      "locEnd": {
+        "line": 31,
+        "column": 22
+      },
+      "kind": "link",
+      "tagName": "Link",
+      "componentName": "RootPage",
+      "capabilities": 26
+    },
+    "zylo-24686ea87a42": {
+      "nodeId": "zylo-24686ea87a42",
+      "filePath": "src/app/page.tsx",
+      "astPathIndex": 8,
+      "locStart": {
+        "line": 33,
+        "column": 13
+      },
+      "locEnd": {
+        "line": 37,
+        "column": 22
+      },
+      "kind": "container",
+      "tagName": "Button",
+      "componentName": "RootPage",
+      "capabilities": 247
+    },
+    "zylo-d07cc951e052": {
+      "nodeId": "zylo-d07cc951e052",
+      "filePath": "src/app/page.tsx",
+      "astPathIndex": 9,
+      "locStart": {
+        "line": 34,
+        "column": 15
+      },
+      "locEnd": {
+        "line": 36,
+        "column": 22
+      },
+      "kind": "link",
+      "tagName": "Link",
+      "componentName": "RootPage",
+      "capabilities": 26
+    },
+    "zylo-419488c75d8f": {
+      "nodeId": "zylo-419488c75d8f",
+      "filePath": "src/app/page.tsx",
+      "astPathIndex": 10,
+      "locStart": {
+        "line": 42,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 90,
+        "column": 15
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "RootPage",
+      "capabilities": 247
+    },
+    "zylo-b32bfcea2712": {
+      "nodeId": "zylo-b32bfcea2712",
+      "filePath": "src/app/page.tsx",
+      "astPathIndex": 11,
+      "locStart": {
+        "line": 43,
+        "column": 11
+      },
+      "locEnd": {
+        "line": 53,
+        "column": 18
+      },
+      "kind": "container",
+      "tagName": "Card",
+      "componentName": "RootPage",
+      "capabilities": 247
+    },
+    "zylo-acd678bdb6c7": {
+      "nodeId": "zylo-acd678bdb6c7",
+      "filePath": "src/app/page.tsx",
+      "astPathIndex": 12,
+      "locStart": {
+        "line": 44,
+        "column": 13
+      },
+      "locEnd": {
+        "line": 47,
+        "column": 26
+      },
+      "kind": "container",
+      "tagName": "CardHeader",
+      "componentName": "RootPage",
+      "capabilities": 247
+    },
+    "zylo-0687ec66d9ac": {
+      "nodeId": "zylo-0687ec66d9ac",
+      "filePath": "src/app/page.tsx",
+      "astPathIndex": 13,
+      "locStart": {
+        "line": 45,
+        "column": 15
+      },
+      "locEnd": {
+        "line": 45,
+        "column": 58
+      },
+      "kind": "icon",
+      "tagName": "Rocket",
+      "componentName": "RootPage",
+      "capabilities": 86
+    },
+    "zylo-16fa417ec335": {
+      "nodeId": "zylo-16fa417ec335",
+      "filePath": "src/app/page.tsx",
+      "astPathIndex": 14,
+      "locStart": {
+        "line": 46,
+        "column": 15
+      },
+      "locEnd": {
+        "line": 46,
+        "column": 65
+      },
+      "kind": "container",
+      "tagName": "CardTitle",
+      "componentName": "RootPage",
+      "capabilities": 247
+    },
+    "zylo-022bdf96919d": {
+      "nodeId": "zylo-022bdf96919d",
+      "filePath": "src/app/page.tsx",
+      "astPathIndex": 15,
+      "locStart": {
+        "line": 48,
+        "column": 13
+      },
+      "locEnd": {
+        "line": 52,
+        "column": 27
+      },
+      "kind": "container",
+      "tagName": "CardContent",
+      "componentName": "RootPage",
+      "capabilities": 247
+    },
+    "zylo-becfc42d7ca6": {
+      "nodeId": "zylo-becfc42d7ca6",
+      "filePath": "src/app/page.tsx",
+      "astPathIndex": 16,
+      "locStart": {
+        "line": 49,
+        "column": 15
+      },
+      "locEnd": {
+        "line": 51,
+        "column": 33
+      },
+      "kind": "container",
+      "tagName": "CardDescription",
+      "componentName": "RootPage",
+      "capabilities": 247
+    },
+    "zylo-c888734b6298": {
+      "nodeId": "zylo-c888734b6298",
+      "filePath": "src/app/page.tsx",
+      "astPathIndex": 17,
+      "locStart": {
+        "line": 55,
+        "column": 11
+      },
+      "locEnd": {
+        "line": 65,
+        "column": 18
+      },
+      "kind": "container",
+      "tagName": "Card",
+      "componentName": "RootPage",
+      "capabilities": 247
+    },
+    "zylo-24ecf88f5e26": {
+      "nodeId": "zylo-24ecf88f5e26",
+      "filePath": "src/app/page.tsx",
+      "astPathIndex": 18,
+      "locStart": {
+        "line": 56,
+        "column": 13
+      },
+      "locEnd": {
+        "line": 59,
+        "column": 26
+      },
+      "kind": "container",
+      "tagName": "CardHeader",
+      "componentName": "RootPage",
+      "capabilities": 247
+    },
+    "zylo-6677e6b4c95f": {
+      "nodeId": "zylo-6677e6b4c95f",
+      "filePath": "src/app/page.tsx",
+      "astPathIndex": 19,
+      "locStart": {
+        "line": 57,
+        "column": 15
+      },
+      "locEnd": {
+        "line": 57,
+        "column": 55
+      },
+      "kind": "icon",
+      "tagName": "Zap",
+      "componentName": "RootPage",
+      "capabilities": 86
+    },
+    "zylo-cbdbdcdd4f7a": {
+      "nodeId": "zylo-cbdbdcdd4f7a",
+      "filePath": "src/app/page.tsx",
+      "astPathIndex": 20,
+      "locStart": {
+        "line": 58,
+        "column": 15
+      },
+      "locEnd": {
+        "line": 58,
+        "column": 67
+      },
+      "kind": "container",
+      "tagName": "CardTitle",
+      "componentName": "RootPage",
+      "capabilities": 247
+    },
+    "zylo-18beeb792aac": {
+      "nodeId": "zylo-18beeb792aac",
+      "filePath": "src/app/page.tsx",
+      "astPathIndex": 21,
+      "locStart": {
+        "line": 60,
+        "column": 13
+      },
+      "locEnd": {
+        "line": 64,
+        "column": 27
+      },
+      "kind": "container",
+      "tagName": "CardContent",
+      "componentName": "RootPage",
+      "capabilities": 247
+    },
+    "zylo-e916cd2639ba": {
+      "nodeId": "zylo-e916cd2639ba",
+      "filePath": "src/app/page.tsx",
+      "astPathIndex": 22,
+      "locStart": {
+        "line": 61,
+        "column": 15
+      },
+      "locEnd": {
+        "line": 63,
+        "column": 33
+      },
+      "kind": "container",
+      "tagName": "CardDescription",
+      "componentName": "RootPage",
+      "capabilities": 247
+    },
+    "zylo-3df995f273e3": {
+      "nodeId": "zylo-3df995f273e3",
+      "filePath": "src/app/page.tsx",
+      "astPathIndex": 23,
+      "locStart": {
+        "line": 67,
+        "column": 11
+      },
+      "locEnd": {
+        "line": 77,
+        "column": 18
+      },
+      "kind": "container",
+      "tagName": "Card",
+      "componentName": "RootPage",
+      "capabilities": 247
+    },
+    "zylo-7a4b4237fcfe": {
+      "nodeId": "zylo-7a4b4237fcfe",
+      "filePath": "src/app/page.tsx",
+      "astPathIndex": 24,
+      "locStart": {
+        "line": 68,
+        "column": 13
+      },
+      "locEnd": {
+        "line": 71,
+        "column": 26
+      },
+      "kind": "container",
+      "tagName": "CardHeader",
+      "componentName": "RootPage",
+      "capabilities": 247
+    },
+    "zylo-1a7a880ee0d4": {
+      "nodeId": "zylo-1a7a880ee0d4",
+      "filePath": "src/app/page.tsx",
+      "astPathIndex": 25,
+      "locStart": {
+        "line": 69,
+        "column": 15
+      },
+      "locEnd": {
+        "line": 69,
+        "column": 58
+      },
+      "kind": "icon",
+      "tagName": "Shield",
+      "componentName": "RootPage",
+      "capabilities": 86
+    },
+    "zylo-c93093eadc02": {
+      "nodeId": "zylo-c93093eadc02",
+      "filePath": "src/app/page.tsx",
+      "astPathIndex": 26,
+      "locStart": {
+        "line": 70,
+        "column": 15
+      },
+      "locEnd": {
+        "line": 70,
+        "column": 69
+      },
+      "kind": "container",
+      "tagName": "CardTitle",
+      "componentName": "RootPage",
+      "capabilities": 247
+    },
+    "zylo-4ee9cc27b65c": {
+      "nodeId": "zylo-4ee9cc27b65c",
+      "filePath": "src/app/page.tsx",
+      "astPathIndex": 27,
+      "locStart": {
+        "line": 72,
+        "column": 13
+      },
+      "locEnd": {
+        "line": 76,
+        "column": 27
+      },
+      "kind": "container",
+      "tagName": "CardContent",
+      "componentName": "RootPage",
+      "capabilities": 247
+    },
+    "zylo-27647a2064d9": {
+      "nodeId": "zylo-27647a2064d9",
+      "filePath": "src/app/page.tsx",
+      "astPathIndex": 28,
+      "locStart": {
+        "line": 73,
+        "column": 15
+      },
+      "locEnd": {
+        "line": 75,
+        "column": 33
+      },
+      "kind": "container",
+      "tagName": "CardDescription",
+      "componentName": "RootPage",
+      "capabilities": 247
+    },
+    "zylo-f83c37773577": {
+      "nodeId": "zylo-f83c37773577",
+      "filePath": "src/app/page.tsx",
+      "astPathIndex": 29,
+      "locStart": {
+        "line": 79,
+        "column": 11
+      },
+      "locEnd": {
+        "line": 89,
+        "column": 18
+      },
+      "kind": "container",
+      "tagName": "Card",
+      "componentName": "RootPage",
+      "capabilities": 247
+    },
+    "zylo-59dfefe29044": {
+      "nodeId": "zylo-59dfefe29044",
+      "filePath": "src/app/page.tsx",
+      "astPathIndex": 30,
+      "locStart": {
+        "line": 80,
+        "column": 13
+      },
+      "locEnd": {
+        "line": 83,
+        "column": 26
+      },
+      "kind": "container",
+      "tagName": "CardHeader",
+      "componentName": "RootPage",
+      "capabilities": 247
+    },
+    "zylo-618f74d78824": {
+      "nodeId": "zylo-618f74d78824",
+      "filePath": "src/app/page.tsx",
+      "astPathIndex": 31,
+      "locStart": {
+        "line": 81,
+        "column": 15
+      },
+      "locEnd": {
+        "line": 81,
+        "column": 56
+      },
+      "kind": "icon",
+      "tagName": "Code",
+      "componentName": "RootPage",
+      "capabilities": 86
+    },
+    "zylo-e43962f1339c": {
+      "nodeId": "zylo-e43962f1339c",
+      "filePath": "src/app/page.tsx",
+      "astPathIndex": 32,
+      "locStart": {
+        "line": 82,
+        "column": 15
+      },
+      "locEnd": {
+        "line": 82,
+        "column": 70
+      },
+      "kind": "container",
+      "tagName": "CardTitle",
+      "componentName": "RootPage",
+      "capabilities": 247
+    },
+    "zylo-bf9fc01d00f9": {
+      "nodeId": "zylo-bf9fc01d00f9",
+      "filePath": "src/app/page.tsx",
+      "astPathIndex": 33,
+      "locStart": {
+        "line": 84,
+        "column": 13
+      },
+      "locEnd": {
+        "line": 88,
+        "column": 27
+      },
+      "kind": "container",
+      "tagName": "CardContent",
+      "componentName": "RootPage",
+      "capabilities": 247
+    },
+    "zylo-a4f338ef3b9b": {
+      "nodeId": "zylo-a4f338ef3b9b",
+      "filePath": "src/app/page.tsx",
+      "astPathIndex": 34,
+      "locStart": {
+        "line": 85,
+        "column": 15
+      },
+      "locEnd": {
+        "line": 87,
+        "column": 33
+      },
+      "kind": "container",
+      "tagName": "CardDescription",
+      "componentName": "RootPage",
+      "capabilities": 247
+    },
+    "zylo-66b88b192697": {
+      "nodeId": "zylo-66b88b192697",
+      "filePath": "src/components/client-safe.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 15,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 24,
+        "column": 13
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-e0a4ed034692": {
+      "nodeId": "zylo-e0a4ed034692",
+      "filePath": "src/components/client-safe.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 36,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 45,
+        "column": 13
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "BrowserOnlyWrapper",
+      "capabilities": 247
+    },
+    "zylo-a45385ae93af": {
+      "nodeId": "zylo-a45385ae93af",
+      "filePath": "src/components/empty-state.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 31,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 52,
+        "column": 11
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "EmptyState",
+      "capabilities": 247
+    },
+    "zylo-c6dcff6c0589": {
+      "nodeId": "zylo-c6dcff6c0589",
+      "filePath": "src/components/empty-state.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 37,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 39,
+        "column": 13
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "EmptyState",
+      "capabilities": 247
+    },
+    "zylo-bc697f4434ab": {
+      "nodeId": "zylo-bc697f4434ab",
+      "filePath": "src/components/empty-state.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 38,
+        "column": 18
+      },
+      "locEnd": {
+        "line": 38,
+        "column": 78
+      },
+      "kind": "icon",
+      "tagName": "FileQuestion",
+      "componentName": "EmptyState",
+      "capabilities": 86
+    },
+    "zylo-d6937bdc1c9d": {
+      "nodeId": "zylo-d6937bdc1c9d",
+      "filePath": "src/components/empty-state.tsx",
+      "astPathIndex": 3,
+      "locStart": {
+        "line": 41,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 41,
+        "column": 62
+      },
+      "kind": "text",
+      "tagName": "h3",
+      "componentName": "EmptyState",
+      "capabilities": 282
+    },
+    "zylo-65fc61081b04": {
+      "nodeId": "zylo-65fc61081b04",
+      "filePath": "src/components/empty-state.tsx",
+      "astPathIndex": 4,
+      "locStart": {
+        "line": 44,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 44,
+        "column": 85
+      },
+      "kind": "text",
+      "tagName": "p",
+      "componentName": "EmptyState",
+      "capabilities": 282
+    },
+    "zylo-53334e8f8f19": {
+      "nodeId": "zylo-53334e8f8f19",
+      "filePath": "src/components/empty-state.tsx",
+      "astPathIndex": 5,
+      "locStart": {
+        "line": 48,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 50,
+        "column": 18
+      },
+      "kind": "container",
+      "tagName": "Button",
+      "componentName": "EmptyState",
+      "capabilities": 247
+    },
+    "zylo-fceb70f02a4c": {
+      "nodeId": "zylo-fceb70f02a4c",
+      "filePath": "src/components/error-boundary.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 64,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 99,
+        "column": 15
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "ErrorBoundary",
+      "capabilities": 247
+    },
+    "zylo-bd170ddd8244": {
+      "nodeId": "zylo-bd170ddd8244",
+      "filePath": "src/components/error-boundary.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 65,
+        "column": 11
+      },
+      "locEnd": {
+        "line": 98,
+        "column": 17
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "ErrorBoundary",
+      "capabilities": 247
+    },
+    "zylo-4aaf9a2780a1": {
+      "nodeId": "zylo-4aaf9a2780a1",
+      "filePath": "src/components/error-boundary.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 66,
+        "column": 13
+      },
+      "locEnd": {
+        "line": 84,
+        "column": 21
+      },
+      "kind": "container",
+      "tagName": "Alert",
+      "componentName": "ErrorBoundary",
+      "capabilities": 247
+    },
+    "zylo-01901454bbea": {
+      "nodeId": "zylo-01901454bbea",
+      "filePath": "src/components/error-boundary.tsx",
+      "astPathIndex": 3,
+      "locStart": {
+        "line": 67,
+        "column": 15
+      },
+      "locEnd": {
+        "line": 67,
+        "column": 52
+      },
+      "kind": "icon",
+      "tagName": "AlertTriangle",
+      "componentName": "ErrorBoundary",
+      "capabilities": 86
+    },
+    "zylo-2c47ce4e0604": {
+      "nodeId": "zylo-2c47ce4e0604",
+      "filePath": "src/components/error-boundary.tsx",
+      "astPathIndex": 4,
+      "locStart": {
+        "line": 68,
+        "column": 15
+      },
+      "locEnd": {
+        "line": 68,
+        "column": 60
+      },
+      "kind": "container",
+      "tagName": "AlertTitle",
+      "componentName": "ErrorBoundary",
+      "capabilities": 247
+    },
+    "zylo-34bb3e2c2e10": {
+      "nodeId": "zylo-34bb3e2c2e10",
+      "filePath": "src/components/error-boundary.tsx",
+      "astPathIndex": 5,
+      "locStart": {
+        "line": 69,
+        "column": 15
+      },
+      "locEnd": {
+        "line": 83,
+        "column": 34
+      },
+      "kind": "container",
+      "tagName": "AlertDescription",
+      "componentName": "ErrorBoundary",
+      "capabilities": 247
+    },
+    "zylo-dfb6059f8f54": {
+      "nodeId": "zylo-dfb6059f8f54",
+      "filePath": "src/components/error-boundary.tsx",
+      "astPathIndex": 6,
+      "locStart": {
+        "line": 71,
+        "column": 19
+      },
+      "locEnd": {
+        "line": 79,
+        "column": 25
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "ErrorBoundary",
+      "capabilities": 247
+    },
+    "zylo-4ca3e552b45c": {
+      "nodeId": "zylo-4ca3e552b45c",
+      "filePath": "src/components/error-boundary.tsx",
+      "astPathIndex": 7,
+      "locStart": {
+        "line": 72,
+        "column": 21
+      },
+      "locEnd": {
+        "line": 72,
+        "column": 78
+      },
+      "kind": "text",
+      "tagName": "p",
+      "componentName": "ErrorBoundary",
+      "capabilities": 282
+    },
+    "zylo-1bfd6fb911bd": {
+      "nodeId": "zylo-1bfd6fb911bd",
+      "filePath": "src/components/error-boundary.tsx",
+      "astPathIndex": 8,
+      "locStart": {
+        "line": 73,
+        "column": 21
+      },
+      "locEnd": {
+        "line": 73,
+        "column": 75
+      },
+      "kind": "text",
+      "tagName": "p",
+      "componentName": "ErrorBoundary",
+      "capabilities": 282
+    },
+    "zylo-6b8830277f13": {
+      "nodeId": "zylo-6b8830277f13",
+      "filePath": "src/components/error-boundary.tsx",
+      "astPathIndex": 9,
+      "locStart": {
+        "line": 75,
+        "column": 23
+      },
+      "locEnd": {
+        "line": 77,
+        "column": 29
+      },
+      "kind": "text",
+      "tagName": "pre",
+      "componentName": "ErrorBoundary",
+      "capabilities": 282
+    },
+    "zylo-cfcb5bc62056": {
+      "nodeId": "zylo-cfcb5bc62056",
+      "filePath": "src/components/error-boundary.tsx",
+      "astPathIndex": 10,
+      "locStart": {
+        "line": 81,
+        "column": 19
+      },
+      "locEnd": {
+        "line": 81,
+        "column": 87
+      },
+      "kind": "text",
+      "tagName": "p",
+      "componentName": "ErrorBoundary",
+      "capabilities": 282
+    },
+    "zylo-171f2a5d1693": {
+      "nodeId": "zylo-171f2a5d1693",
+      "filePath": "src/components/error-boundary.tsx",
+      "astPathIndex": 11,
+      "locStart": {
+        "line": 86,
+        "column": 13
+      },
+      "locEnd": {
+        "line": 97,
+        "column": 19
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "ErrorBoundary",
+      "capabilities": 247
+    },
+    "zylo-1ebfbd4ac441": {
+      "nodeId": "zylo-1ebfbd4ac441",
+      "filePath": "src/components/error-boundary.tsx",
+      "astPathIndex": 12,
+      "locStart": {
+        "line": 87,
+        "column": 15
+      },
+      "locEnd": {
+        "line": 89,
+        "column": 24
+      },
+      "kind": "container",
+      "tagName": "Button",
+      "componentName": "ErrorBoundary",
+      "capabilities": 247
+    },
+    "zylo-c0edee562a51": {
+      "nodeId": "zylo-c0edee562a51",
+      "filePath": "src/components/error-boundary.tsx",
+      "astPathIndex": 13,
+      "locStart": {
+        "line": 90,
+        "column": 15
+      },
+      "locEnd": {
+        "line": 96,
+        "column": 24
+      },
+      "kind": "container",
+      "tagName": "Button",
+      "componentName": "ErrorBoundary",
+      "capabilities": 247
+    },
+    "zylo-c0ad48f78850": {
+      "nodeId": "zylo-c0ad48f78850",
+      "filePath": "src/components/loading-skeleton.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 18,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 22,
+        "column": 11
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "LoadingSkeleton",
+      "capabilities": 247
+    },
+    "zylo-970722d269e9": {
+      "nodeId": "zylo-970722d269e9",
+      "filePath": "src/components/loading-skeleton.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 31,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 35,
+        "column": 11
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "CardSkeleton",
+      "capabilities": 247
+    },
+    "zylo-315aa681444b": {
+      "nodeId": "zylo-315aa681444b",
+      "filePath": "src/components/loading-skeleton.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 32,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 32,
+        "column": 48
+      },
+      "kind": "container",
+      "tagName": "LoadingSkeleton",
+      "componentName": "CardSkeleton",
+      "capabilities": 247
+    },
+    "zylo-e132820e3df5": {
+      "nodeId": "zylo-e132820e3df5",
+      "filePath": "src/components/loading-skeleton.tsx",
+      "astPathIndex": 3,
+      "locStart": {
+        "line": 33,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 33,
+        "column": 53
+      },
+      "kind": "container",
+      "tagName": "LoadingSkeleton",
+      "componentName": "CardSkeleton",
+      "capabilities": 247
+    },
+    "zylo-c3d4452a463d": {
+      "nodeId": "zylo-c3d4452a463d",
+      "filePath": "src/components/loading-skeleton.tsx",
+      "astPathIndex": 4,
+      "locStart": {
+        "line": 34,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 34,
+        "column": 55
+      },
+      "kind": "container",
+      "tagName": "LoadingSkeleton",
+      "componentName": "CardSkeleton",
+      "capabilities": 247
+    },
+    "zylo-a70381e69fdc": {
+      "nodeId": "zylo-a70381e69fdc",
+      "filePath": "src/components/loading-skeleton.tsx",
+      "astPathIndex": 5,
+      "locStart": {
+        "line": 41,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 51,
+        "column": 11
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "ListSkeleton",
+      "capabilities": 247
+    },
+    "zylo-a68c38f1b993": {
+      "nodeId": "zylo-a68c38f1b993",
+      "filePath": "src/components/loading-skeleton.tsx",
+      "astPathIndex": 6,
+      "locStart": {
+        "line": 43,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 49,
+        "column": 15
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "ListSkeleton",
+      "capabilities": 247
+    },
+    "zylo-d65fa43753d5": {
+      "nodeId": "zylo-d65fa43753d5",
+      "filePath": "src/components/loading-skeleton.tsx",
+      "astPathIndex": 7,
+      "locStart": {
+        "line": 44,
+        "column": 11
+      },
+      "locEnd": {
+        "line": 44,
+        "column": 65
+      },
+      "kind": "list",
+      "tagName": "LoadingSkeleton",
+      "componentName": "ListSkeleton",
+      "capabilities": 59
+    },
+    "zylo-c50ee2fbec13": {
+      "nodeId": "zylo-c50ee2fbec13",
+      "filePath": "src/components/loading-skeleton.tsx",
+      "astPathIndex": 8,
+      "locStart": {
+        "line": 45,
+        "column": 11
+      },
+      "locEnd": {
+        "line": 48,
+        "column": 17
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "ListSkeleton",
+      "capabilities": 247
+    },
+    "zylo-d645e4f831cd": {
+      "nodeId": "zylo-d645e4f831cd",
+      "filePath": "src/components/loading-skeleton.tsx",
+      "astPathIndex": 9,
+      "locStart": {
+        "line": 46,
+        "column": 13
+      },
+      "locEnd": {
+        "line": 46,
+        "column": 54
+      },
+      "kind": "list",
+      "tagName": "LoadingSkeleton",
+      "componentName": "ListSkeleton",
+      "capabilities": 59
+    },
+    "zylo-e401ec267edd": {
+      "nodeId": "zylo-e401ec267edd",
+      "filePath": "src/components/loading-skeleton.tsx",
+      "astPathIndex": 10,
+      "locStart": {
+        "line": 47,
+        "column": 13
+      },
+      "locEnd": {
+        "line": 47,
+        "column": 54
+      },
+      "kind": "list",
+      "tagName": "LoadingSkeleton",
+      "componentName": "ListSkeleton",
+      "capabilities": 59
+    },
+    "zylo-e9fa1f685eb0": {
+      "nodeId": "zylo-e9fa1f685eb0",
+      "filePath": "src/components/loading-skeleton.tsx",
+      "astPathIndex": 11,
+      "locStart": {
+        "line": 57,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 65,
+        "column": 11
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "TableSkeleton",
+      "capabilities": 247
+    },
+    "zylo-9018d34f2936": {
+      "nodeId": "zylo-9018d34f2936",
+      "filePath": "src/components/loading-skeleton.tsx",
+      "astPathIndex": 12,
+      "locStart": {
+        "line": 59,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 63,
+        "column": 15
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "TableSkeleton",
+      "capabilities": 247
+    },
+    "zylo-366157ec5e80": {
+      "nodeId": "zylo-366157ec5e80",
+      "filePath": "src/components/loading-skeleton.tsx",
+      "astPathIndex": 13,
+      "locStart": {
+        "line": 61,
+        "column": 13
+      },
+      "locEnd": {
+        "line": 61,
+        "column": 64
+      },
+      "kind": "container",
+      "tagName": "LoadingSkeleton",
+      "componentName": "TableSkeleton",
+      "capabilities": 247
+    },
+    "zylo-adbed2128d4e": {
+      "nodeId": "zylo-adbed2128d4e",
+      "filePath": "src/components/query-provider.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 10,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 12,
+        "column": 27
+      },
+      "kind": "container",
+      "tagName": "QueryClientProvider",
+      "componentName": "QueryProvider",
+      "capabilities": 247
+    },
+    "zylo-cbe29684d4a6": {
+      "nodeId": "zylo-cbe29684d4a6",
+      "filePath": "src/components/theme-provider.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 10,
+        "column": 10
+      },
+      "locEnd": {
+        "line": 10,
+        "column": 72
+      },
+      "kind": "container",
+      "tagName": "NextThemesProvider",
+      "componentName": "ThemeProvider",
+      "capabilities": 247
+    },
+    "zylo-074fa2794f01": {
+      "nodeId": "zylo-074fa2794f01",
+      "filePath": "src/app/login/page.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 42,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 94,
+        "column": 11
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "LoginPage",
+      "capabilities": 247
+    },
+    "zylo-e663781a9a82": {
+      "nodeId": "zylo-e663781a9a82",
+      "filePath": "src/app/login/page.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 43,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 93,
+        "column": 14
+      },
+      "kind": "container",
+      "tagName": "Card",
+      "componentName": "LoginPage",
+      "capabilities": 247
+    },
+    "zylo-6d4b9df87657": {
+      "nodeId": "zylo-6d4b9df87657",
+      "filePath": "src/app/login/page.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 44,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 49,
+        "column": 22
+      },
+      "kind": "container",
+      "tagName": "CardHeader",
+      "componentName": "LoginPage",
+      "capabilities": 247
+    },
+    "zylo-d41f57e44be7": {
+      "nodeId": "zylo-d41f57e44be7",
+      "filePath": "src/app/login/page.tsx",
+      "astPathIndex": 3,
+      "locStart": {
+        "line": 45,
+        "column": 11
+      },
+      "locEnd": {
+        "line": 45,
+        "column": 62
+      },
+      "kind": "container",
+      "tagName": "CardTitle",
+      "componentName": "LoginPage",
+      "capabilities": 247
+    },
+    "zylo-102344b5300b": {
+      "nodeId": "zylo-102344b5300b",
+      "filePath": "src/app/login/page.tsx",
+      "astPathIndex": 4,
+      "locStart": {
+        "line": 46,
+        "column": 11
+      },
+      "locEnd": {
+        "line": 48,
+        "column": 29
+      },
+      "kind": "container",
+      "tagName": "CardDescription",
+      "componentName": "LoginPage",
+      "capabilities": 247
+    },
+    "zylo-a763969e6a7d": {
+      "nodeId": "zylo-a763969e6a7d",
+      "filePath": "src/app/login/page.tsx",
+      "astPathIndex": 5,
+      "locStart": {
+        "line": 50,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 92,
+        "column": 16
+      },
+      "kind": "container",
+      "tagName": "form",
+      "componentName": "LoginPage",
+      "capabilities": 247
+    },
+    "zylo-50cbfc5da672": {
+      "nodeId": "zylo-50cbfc5da672",
+      "filePath": "src/app/login/page.tsx",
+      "astPathIndex": 6,
+      "locStart": {
+        "line": 51,
+        "column": 11
+      },
+      "locEnd": {
+        "line": 80,
+        "column": 25
+      },
+      "kind": "container",
+      "tagName": "CardContent",
+      "componentName": "LoginPage",
+      "capabilities": 247
+    },
+    "zylo-25e81f5db00f": {
+      "nodeId": "zylo-25e81f5db00f",
+      "filePath": "src/app/login/page.tsx",
+      "astPathIndex": 7,
+      "locStart": {
+        "line": 52,
+        "column": 13
+      },
+      "locEnd": {
+        "line": 63,
+        "column": 19
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "LoginPage",
+      "capabilities": 247
+    },
+    "zylo-85464ab352be": {
+      "nodeId": "zylo-85464ab352be",
+      "filePath": "src/app/login/page.tsx",
+      "astPathIndex": 8,
+      "locStart": {
+        "line": 53,
+        "column": 15
+      },
+      "locEnd": {
+        "line": 53,
+        "column": 51
+      },
+      "kind": "container",
+      "tagName": "Label",
+      "componentName": "LoginPage",
+      "capabilities": 247
+    },
+    "zylo-bc8b846097f0": {
+      "nodeId": "zylo-bc8b846097f0",
+      "filePath": "src/app/login/page.tsx",
+      "astPathIndex": 9,
+      "locStart": {
+        "line": 54,
+        "column": 15
+      },
+      "locEnd": {
+        "line": 62,
+        "column": 17
+      },
+      "kind": "container",
+      "tagName": "Input",
+      "componentName": "LoginPage",
+      "capabilities": 247
+    },
+    "zylo-3f43f88e0603": {
+      "nodeId": "zylo-3f43f88e0603",
+      "filePath": "src/app/login/page.tsx",
+      "astPathIndex": 10,
+      "locStart": {
+        "line": 64,
+        "column": 13
+      },
+      "locEnd": {
+        "line": 74,
+        "column": 19
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "LoginPage",
+      "capabilities": 247
+    },
+    "zylo-5bf9e97ddf31": {
+      "nodeId": "zylo-5bf9e97ddf31",
+      "filePath": "src/app/login/page.tsx",
+      "astPathIndex": 11,
+      "locStart": {
+        "line": 65,
+        "column": 15
+      },
+      "locEnd": {
+        "line": 65,
+        "column": 57
+      },
+      "kind": "container",
+      "tagName": "Label",
+      "componentName": "LoginPage",
+      "capabilities": 247
+    },
+    "zylo-362df12560bf": {
+      "nodeId": "zylo-362df12560bf",
+      "filePath": "src/app/login/page.tsx",
+      "astPathIndex": 12,
+      "locStart": {
+        "line": 66,
+        "column": 15
+      },
+      "locEnd": {
+        "line": 73,
+        "column": 17
+      },
+      "kind": "container",
+      "tagName": "Input",
+      "componentName": "LoginPage",
+      "capabilities": 247
+    },
+    "zylo-984b50c67f62": {
+      "nodeId": "zylo-984b50c67f62",
+      "filePath": "src/app/login/page.tsx",
+      "astPathIndex": 13,
+      "locStart": {
+        "line": 76,
+        "column": 15
+      },
+      "locEnd": {
+        "line": 78,
+        "column": 21
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "LoginPage",
+      "capabilities": 247
+    },
+    "zylo-6e4f60c112e9": {
+      "nodeId": "zylo-6e4f60c112e9",
+      "filePath": "src/app/login/page.tsx",
+      "astPathIndex": 14,
+      "locStart": {
+        "line": 81,
+        "column": 11
+      },
+      "locEnd": {
+        "line": 91,
+        "column": 24
+      },
+      "kind": "container",
+      "tagName": "CardFooter",
+      "componentName": "LoginPage",
+      "capabilities": 247
+    },
+    "zylo-ce40cbafa0ba": {
+      "nodeId": "zylo-ce40cbafa0ba",
+      "filePath": "src/app/login/page.tsx",
+      "astPathIndex": 15,
+      "locStart": {
+        "line": 82,
+        "column": 13
+      },
+      "locEnd": {
+        "line": 84,
+        "column": 22
+      },
+      "kind": "container",
+      "tagName": "Button",
+      "componentName": "LoginPage",
+      "capabilities": 247
+    },
+    "zylo-272bce8733bd": {
+      "nodeId": "zylo-272bce8733bd",
+      "filePath": "src/app/login/page.tsx",
+      "astPathIndex": 16,
+      "locStart": {
+        "line": 85,
+        "column": 13
+      },
+      "locEnd": {
+        "line": 90,
+        "column": 17
+      },
+      "kind": "text",
+      "tagName": "p",
+      "componentName": "LoginPage",
+      "capabilities": 282
+    },
+    "zylo-92f23926e123": {
+      "nodeId": "zylo-92f23926e123",
+      "filePath": "src/app/login/page.tsx",
+      "astPathIndex": 17,
+      "locStart": {
+        "line": 87,
+        "column": 15
+      },
+      "locEnd": {
+        "line": 89,
+        "column": 22
+      },
+      "kind": "link",
+      "tagName": "Link",
+      "componentName": "LoginPage",
+      "capabilities": 26
+    },
+    "zylo-5b0a4bc4a680": {
+      "nodeId": "zylo-5b0a4bc4a680",
+      "filePath": "src/app/signup/page.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 54,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 118,
+        "column": 11
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "SignupPage",
+      "capabilities": 247
+    },
+    "zylo-0f86225bbf36": {
+      "nodeId": "zylo-0f86225bbf36",
+      "filePath": "src/app/signup/page.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 55,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 117,
+        "column": 14
+      },
+      "kind": "container",
+      "tagName": "Card",
+      "componentName": "SignupPage",
+      "capabilities": 247
+    },
+    "zylo-bc191a90aae1": {
+      "nodeId": "zylo-bc191a90aae1",
+      "filePath": "src/app/signup/page.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 56,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 61,
+        "column": 22
+      },
+      "kind": "container",
+      "tagName": "CardHeader",
+      "componentName": "SignupPage",
+      "capabilities": 247
+    },
+    "zylo-dca6bcdef965": {
+      "nodeId": "zylo-dca6bcdef965",
+      "filePath": "src/app/signup/page.tsx",
+      "astPathIndex": 3,
+      "locStart": {
+        "line": 57,
+        "column": 11
+      },
+      "locEnd": {
+        "line": 57,
+        "column": 72
+      },
+      "kind": "container",
+      "tagName": "CardTitle",
+      "componentName": "SignupPage",
+      "capabilities": 247
+    },
+    "zylo-610f7bd1f7b7": {
+      "nodeId": "zylo-610f7bd1f7b7",
+      "filePath": "src/app/signup/page.tsx",
+      "astPathIndex": 4,
+      "locStart": {
+        "line": 58,
+        "column": 11
+      },
+      "locEnd": {
+        "line": 60,
+        "column": 29
+      },
+      "kind": "container",
+      "tagName": "CardDescription",
+      "componentName": "SignupPage",
+      "capabilities": 247
+    },
+    "zylo-1e7b17e581d1": {
+      "nodeId": "zylo-1e7b17e581d1",
+      "filePath": "src/app/signup/page.tsx",
+      "astPathIndex": 5,
+      "locStart": {
+        "line": 62,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 116,
+        "column": 16
+      },
+      "kind": "container",
+      "tagName": "form",
+      "componentName": "SignupPage",
+      "capabilities": 247
+    },
+    "zylo-3b697f72282c": {
+      "nodeId": "zylo-3b697f72282c",
+      "filePath": "src/app/signup/page.tsx",
+      "astPathIndex": 6,
+      "locStart": {
+        "line": 63,
+        "column": 11
+      },
+      "locEnd": {
+        "line": 104,
+        "column": 25
+      },
+      "kind": "container",
+      "tagName": "CardContent",
+      "componentName": "SignupPage",
+      "capabilities": 247
+    },
+    "zylo-3266c51491ab": {
+      "nodeId": "zylo-3266c51491ab",
+      "filePath": "src/app/signup/page.tsx",
+      "astPathIndex": 7,
+      "locStart": {
+        "line": 64,
+        "column": 13
+      },
+      "locEnd": {
+        "line": 75,
+        "column": 19
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "SignupPage",
+      "capabilities": 247
+    },
+    "zylo-4e90e40be427": {
+      "nodeId": "zylo-4e90e40be427",
+      "filePath": "src/app/signup/page.tsx",
+      "astPathIndex": 8,
+      "locStart": {
+        "line": 65,
+        "column": 15
+      },
+      "locEnd": {
+        "line": 65,
+        "column": 51
+      },
+      "kind": "container",
+      "tagName": "Label",
+      "componentName": "SignupPage",
+      "capabilities": 247
+    },
+    "zylo-0e3369915d76": {
+      "nodeId": "zylo-0e3369915d76",
+      "filePath": "src/app/signup/page.tsx",
+      "astPathIndex": 9,
+      "locStart": {
+        "line": 66,
+        "column": 15
+      },
+      "locEnd": {
+        "line": 74,
+        "column": 17
+      },
+      "kind": "container",
+      "tagName": "Input",
+      "componentName": "SignupPage",
+      "capabilities": 247
+    },
+    "zylo-e0558e4a1374": {
+      "nodeId": "zylo-e0558e4a1374",
+      "filePath": "src/app/signup/page.tsx",
+      "astPathIndex": 10,
+      "locStart": {
+        "line": 76,
+        "column": 13
+      },
+      "locEnd": {
+        "line": 87,
+        "column": 19
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "SignupPage",
+      "capabilities": 247
+    },
+    "zylo-a3f757031618": {
+      "nodeId": "zylo-a3f757031618",
+      "filePath": "src/app/signup/page.tsx",
+      "astPathIndex": 11,
+      "locStart": {
+        "line": 77,
+        "column": 15
+      },
+      "locEnd": {
+        "line": 77,
+        "column": 57
+      },
+      "kind": "container",
+      "tagName": "Label",
+      "componentName": "SignupPage",
+      "capabilities": 247
+    },
+    "zylo-0fb9056fad79": {
+      "nodeId": "zylo-0fb9056fad79",
+      "filePath": "src/app/signup/page.tsx",
+      "astPathIndex": 12,
+      "locStart": {
+        "line": 78,
+        "column": 15
+      },
+      "locEnd": {
+        "line": 86,
+        "column": 17
+      },
+      "kind": "container",
+      "tagName": "Input",
+      "componentName": "SignupPage",
+      "capabilities": 247
+    },
+    "zylo-ea5303092993": {
+      "nodeId": "zylo-ea5303092993",
+      "filePath": "src/app/signup/page.tsx",
+      "astPathIndex": 13,
+      "locStart": {
+        "line": 88,
+        "column": 13
+      },
+      "locEnd": {
+        "line": 98,
+        "column": 19
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "SignupPage",
+      "capabilities": 247
+    },
+    "zylo-f1a22bc15aa2": {
+      "nodeId": "zylo-f1a22bc15aa2",
+      "filePath": "src/app/signup/page.tsx",
+      "astPathIndex": 14,
+      "locStart": {
+        "line": 89,
+        "column": 15
+      },
+      "locEnd": {
+        "line": 89,
+        "column": 72
+      },
+      "kind": "container",
+      "tagName": "Label",
+      "componentName": "SignupPage",
+      "capabilities": 247
+    },
+    "zylo-c5acaec6c515": {
+      "nodeId": "zylo-c5acaec6c515",
+      "filePath": "src/app/signup/page.tsx",
+      "astPathIndex": 15,
+      "locStart": {
+        "line": 90,
+        "column": 15
+      },
+      "locEnd": {
+        "line": 97,
+        "column": 17
+      },
+      "kind": "container",
+      "tagName": "Input",
+      "componentName": "SignupPage",
+      "capabilities": 247
+    },
+    "zylo-8e6af42fc6e7": {
+      "nodeId": "zylo-8e6af42fc6e7",
+      "filePath": "src/app/signup/page.tsx",
+      "astPathIndex": 16,
+      "locStart": {
+        "line": 100,
+        "column": 15
+      },
+      "locEnd": {
+        "line": 102,
+        "column": 21
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "SignupPage",
+      "capabilities": 247
+    },
+    "zylo-ea830b2b4c64": {
+      "nodeId": "zylo-ea830b2b4c64",
+      "filePath": "src/app/signup/page.tsx",
+      "astPathIndex": 17,
+      "locStart": {
+        "line": 105,
+        "column": 11
+      },
+      "locEnd": {
+        "line": 115,
+        "column": 24
+      },
+      "kind": "container",
+      "tagName": "CardFooter",
+      "componentName": "SignupPage",
+      "capabilities": 247
+    },
+    "zylo-a7f7f7ce0aa0": {
+      "nodeId": "zylo-a7f7f7ce0aa0",
+      "filePath": "src/app/signup/page.tsx",
+      "astPathIndex": 18,
+      "locStart": {
+        "line": 106,
+        "column": 13
+      },
+      "locEnd": {
+        "line": 108,
+        "column": 22
+      },
+      "kind": "container",
+      "tagName": "Button",
+      "componentName": "SignupPage",
+      "capabilities": 247
+    },
+    "zylo-556190a729fc": {
+      "nodeId": "zylo-556190a729fc",
+      "filePath": "src/app/signup/page.tsx",
+      "astPathIndex": 19,
+      "locStart": {
+        "line": 109,
+        "column": 13
+      },
+      "locEnd": {
+        "line": 114,
+        "column": 17
+      },
+      "kind": "text",
+      "tagName": "p",
+      "componentName": "SignupPage",
+      "capabilities": 282
+    },
+    "zylo-22a43e978aab": {
+      "nodeId": "zylo-22a43e978aab",
+      "filePath": "src/app/signup/page.tsx",
+      "astPathIndex": 20,
+      "locStart": {
+        "line": 111,
+        "column": 15
+      },
+      "locEnd": {
+        "line": 113,
+        "column": 22
+      },
+      "kind": "link",
+      "tagName": "Link",
+      "componentName": "SignupPage",
+      "capabilities": 26
+    },
+    "zylo-d57f911ec553": {
+      "nodeId": "zylo-d57f911ec553",
+      "filePath": "src/components/ui/accordion.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 13,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 17,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "Item",
+      "capabilities": 247
+    },
+    "zylo-2684513e9767": {
+      "nodeId": "zylo-2684513e9767",
+      "filePath": "src/components/ui/accordion.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 25,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 37,
+        "column": 31
+      },
+      "kind": "container",
+      "tagName": "Header",
+      "capabilities": 247
+    },
+    "zylo-3967e3d84ee9": {
+      "nodeId": "zylo-3967e3d84ee9",
+      "filePath": "src/components/ui/accordion.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 26,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 36,
+        "column": 34
+      },
+      "kind": "container",
+      "tagName": "Trigger",
+      "capabilities": 247
+    },
+    "zylo-b16de0d34e39": {
+      "nodeId": "zylo-b16de0d34e39",
+      "filePath": "src/components/ui/accordion.tsx",
+      "astPathIndex": 3,
+      "locStart": {
+        "line": 35,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 35,
+        "column": 85
+      },
+      "kind": "icon",
+      "tagName": "ChevronDown",
+      "capabilities": 86
+    },
+    "zylo-12d85b603b45": {
+      "nodeId": "zylo-12d85b603b45",
+      "filePath": "src/components/ui/accordion.tsx",
+      "astPathIndex": 4,
+      "locStart": {
+        "line": 45,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 51,
+        "column": 32
+      },
+      "kind": "container",
+      "tagName": "Content",
+      "capabilities": 247
+    },
+    "zylo-7e737183e71a": {
+      "nodeId": "zylo-7e737183e71a",
+      "filePath": "src/components/ui/accordion.tsx",
+      "astPathIndex": 5,
+      "locStart": {
+        "line": 50,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 50,
+        "column": 65
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-87e99e06f449": {
+      "nodeId": "zylo-87e99e06f449",
+      "filePath": "src/components/ui/alert-dialog.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 17,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 24,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "Overlay",
+      "capabilities": 247
+    },
+    "zylo-f9726c5d3bfd": {
+      "nodeId": "zylo-f9726c5d3bfd",
+      "filePath": "src/components/ui/alert-dialog.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 32,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 42,
+        "column": 23
+      },
+      "kind": "container",
+      "tagName": "AlertDialogPortal",
+      "capabilities": 247
+    },
+    "zylo-add365680d47": {
+      "nodeId": "zylo-add365680d47",
+      "filePath": "src/components/ui/alert-dialog.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 33,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 33,
+        "column": 27
+      },
+      "kind": "container",
+      "tagName": "AlertDialogOverlay",
+      "capabilities": 247
+    },
+    "zylo-5231a1470b42": {
+      "nodeId": "zylo-5231a1470b42",
+      "filePath": "src/components/ui/alert-dialog.tsx",
+      "astPathIndex": 3,
+      "locStart": {
+        "line": 34,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 41,
+        "column": 7
+      },
+      "kind": "container",
+      "tagName": "Content",
+      "capabilities": 247
+    },
+    "zylo-1899f67f270a": {
+      "nodeId": "zylo-1899f67f270a",
+      "filePath": "src/components/ui/alert-dialog.tsx",
+      "astPathIndex": 4,
+      "locStart": {
+        "line": 50,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 56,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "AlertDialogHeader",
+      "capabilities": 247
+    },
+    "zylo-0e7c3e0adee4": {
+      "nodeId": "zylo-0e7c3e0adee4",
+      "filePath": "src/components/ui/alert-dialog.tsx",
+      "astPathIndex": 5,
+      "locStart": {
+        "line": 64,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 70,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "AlertDialogFooter",
+      "capabilities": 247
+    },
+    "zylo-e6640807c1b5": {
+      "nodeId": "zylo-e6640807c1b5",
+      "filePath": "src/components/ui/alert-dialog.tsx",
+      "astPathIndex": 6,
+      "locStart": {
+        "line": 78,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 82,
+        "column": 5
+      },
+      "kind": "text",
+      "tagName": "Title",
+      "capabilities": 282
+    },
+    "zylo-a2ea6831ba55": {
+      "nodeId": "zylo-a2ea6831ba55",
+      "filePath": "src/components/ui/alert-dialog.tsx",
+      "astPathIndex": 7,
+      "locStart": {
+        "line": 90,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 94,
+        "column": 5
+      },
+      "kind": "text",
+      "tagName": "Description",
+      "capabilities": 282
+    },
+    "zylo-b5915d33bcc1": {
+      "nodeId": "zylo-b5915d33bcc1",
+      "filePath": "src/components/ui/alert-dialog.tsx",
+      "astPathIndex": 8,
+      "locStart": {
+        "line": 103,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 107,
+        "column": 5
+      },
+      "kind": "button",
+      "tagName": "Action",
+      "capabilities": 126
+    },
+    "zylo-96e125e72c00": {
+      "nodeId": "zylo-96e125e72c00",
+      "filePath": "src/components/ui/alert-dialog.tsx",
+      "astPathIndex": 9,
+      "locStart": {
+        "line": 115,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 123,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "Cancel",
+      "capabilities": 247
+    },
+    "zylo-ade4216d3103": {
+      "nodeId": "zylo-ade4216d3103",
+      "filePath": "src/components/ui/alert.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 26,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 31,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-2a2dc6770c47": {
+      "nodeId": "zylo-2a2dc6770c47",
+      "filePath": "src/components/ui/alert.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 39,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 43,
+        "column": 5
+      },
+      "kind": "text",
+      "tagName": "h5",
+      "capabilities": 282
+    },
+    "zylo-5563f99a8c8f": {
+      "nodeId": "zylo-5563f99a8c8f",
+      "filePath": "src/components/ui/alert.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 51,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 55,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-21926e016dd9": {
+      "nodeId": "zylo-21926e016dd9",
+      "filePath": "src/components/ui/avatar.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 10,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 17,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "Root",
+      "capabilities": 247
+    },
+    "zylo-85284e35a379": {
+      "nodeId": "zylo-85284e35a379",
+      "filePath": "src/components/ui/avatar.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 25,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 29,
+        "column": 5
+      },
+      "kind": "media",
+      "tagName": "Image",
+      "capabilities": 742
+    },
+    "zylo-aa15c9963af3": {
+      "nodeId": "zylo-aa15c9963af3",
+      "filePath": "src/components/ui/avatar.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 37,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 44,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "Fallback",
+      "capabilities": 247
+    },
+    "zylo-a873fb2741d8": {
+      "nodeId": "zylo-a873fb2741d8",
+      "filePath": "src/components/ui/badge.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 32,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 32,
+        "column": 77
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "Badge",
+      "capabilities": 247
+    },
+    "zylo-9624229f9fcb": {
+      "nodeId": "zylo-9624229f9fcb",
+      "filePath": "src/components/ui/breadcrumb.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 12,
+        "column": 26
+      },
+      "locEnd": {
+        "line": 12,
+        "column": 78
+      },
+      "kind": "container",
+      "tagName": "nav",
+      "capabilities": 247
+    },
+    "zylo-3950f49fb225": {
+      "nodeId": "zylo-3950f49fb225",
+      "filePath": "src/components/ui/breadcrumb.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 19,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 26,
+        "column": 5
+      },
+      "kind": "list",
+      "tagName": "ol",
+      "capabilities": 59
+    },
+    "zylo-26d2ed5092f6": {
+      "nodeId": "zylo-26d2ed5092f6",
+      "filePath": "src/components/ui/breadcrumb.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 34,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 38,
+        "column": 5
+      },
+      "kind": "list",
+      "tagName": "li",
+      "capabilities": 59
+    },
+    "zylo-bc0336f8193f": {
+      "nodeId": "zylo-bc0336f8193f",
+      "filePath": "src/components/ui/breadcrumb.tsx",
+      "astPathIndex": 3,
+      "locStart": {
+        "line": 51,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 55,
+        "column": 7
+      },
+      "kind": "container",
+      "tagName": "Comp",
+      "capabilities": 247
+    },
+    "zylo-b6e6d6329e82": {
+      "nodeId": "zylo-b6e6d6329e82",
+      "filePath": "src/components/ui/breadcrumb.tsx",
+      "astPathIndex": 4,
+      "locStart": {
+        "line": 64,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 71,
+        "column": 5
+      },
+      "kind": "text",
+      "tagName": "span",
+      "capabilities": 282
+    },
+    "zylo-eaeb3f7acab2": {
+      "nodeId": "zylo-eaeb3f7acab2",
+      "filePath": "src/components/ui/breadcrumb.tsx",
+      "astPathIndex": 5,
+      "locStart": {
+        "line": 80,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 87,
+        "column": 8
+      },
+      "kind": "list",
+      "tagName": "li",
+      "componentName": "BreadcrumbSeparator",
+      "capabilities": 59
+    },
+    "zylo-295ec4c10700": {
+      "nodeId": "zylo-295ec4c10700",
+      "filePath": "src/components/ui/breadcrumb.tsx",
+      "astPathIndex": 6,
+      "locStart": {
+        "line": 86,
+        "column": 18
+      },
+      "locEnd": {
+        "line": 86,
+        "column": 34
+      },
+      "kind": "icon",
+      "tagName": "ChevronRight",
+      "componentName": "BreadcrumbSeparator",
+      "capabilities": 86
+    },
+    "zylo-96cd9535d739": {
+      "nodeId": "zylo-96cd9535d739",
+      "filePath": "src/components/ui/breadcrumb.tsx",
+      "astPathIndex": 7,
+      "locStart": {
+        "line": 95,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 103,
+        "column": 10
+      },
+      "kind": "text",
+      "tagName": "span",
+      "componentName": "BreadcrumbEllipsis",
+      "capabilities": 282
+    },
+    "zylo-80ad32764498": {
+      "nodeId": "zylo-80ad32764498",
+      "filePath": "src/components/ui/breadcrumb.tsx",
+      "astPathIndex": 8,
+      "locStart": {
+        "line": 101,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 101,
+        "column": 43
+      },
+      "kind": "icon",
+      "tagName": "MoreHorizontal",
+      "componentName": "BreadcrumbEllipsis",
+      "capabilities": 86
+    },
+    "zylo-dd601b751e19": {
+      "nodeId": "zylo-dd601b751e19",
+      "filePath": "src/components/ui/breadcrumb.tsx",
+      "astPathIndex": 9,
+      "locStart": {
+        "line": 102,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 102,
+        "column": 42
+      },
+      "kind": "text",
+      "tagName": "span",
+      "componentName": "BreadcrumbEllipsis",
+      "capabilities": 282
+    },
+    "zylo-1fc08e4bbade": {
+      "nodeId": "zylo-1fc08e4bbade",
+      "filePath": "src/components/ui/button.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 46,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 50,
+        "column": 9
+      },
+      "kind": "container",
+      "tagName": "Comp",
+      "capabilities": 247
+    },
+    "zylo-9c3d0308e47b": {
+      "nodeId": "zylo-9c3d0308e47b",
+      "filePath": "src/components/ui/calendar.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 17,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 58,
+        "column": 7
+      },
+      "kind": "container",
+      "tagName": "DayPicker",
+      "componentName": "Calendar",
+      "capabilities": 247
+    },
+    "zylo-2fab22f77999": {
+      "nodeId": "zylo-2fab22f77999",
+      "filePath": "src/components/ui/calendar.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 55,
+        "column": 60
+      },
+      "locEnd": {
+        "line": 55,
+        "column": 95
+      },
+      "kind": "icon",
+      "tagName": "ChevronLeft",
+      "componentName": "Calendar",
+      "capabilities": 86
+    },
+    "zylo-cd892b874db2": {
+      "nodeId": "zylo-cd892b874db2",
+      "filePath": "src/components/ui/calendar.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 55,
+        "column": 98
+      },
+      "locEnd": {
+        "line": 55,
+        "column": 134
+      },
+      "kind": "icon",
+      "tagName": "ChevronRight",
+      "componentName": "Calendar",
+      "capabilities": 86
+    },
+    "zylo-6b9e63c91853": {
+      "nodeId": "zylo-6b9e63c91853",
+      "filePath": "src/components/ui/card.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 9,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 16,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-2e2321e8bcf0": {
+      "nodeId": "zylo-2e2321e8bcf0",
+      "filePath": "src/components/ui/card.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 24,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 28,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-6e1b3cf86266": {
+      "nodeId": "zylo-6e1b3cf86266",
+      "filePath": "src/components/ui/card.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 36,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 43,
+        "column": 5
+      },
+      "kind": "text",
+      "tagName": "h3",
+      "capabilities": 282
+    },
+    "zylo-f943f9d2a5bc": {
+      "nodeId": "zylo-f943f9d2a5bc",
+      "filePath": "src/components/ui/card.tsx",
+      "astPathIndex": 3,
+      "locStart": {
+        "line": 51,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 55,
+        "column": 5
+      },
+      "kind": "text",
+      "tagName": "p",
+      "capabilities": 282
+    },
+    "zylo-4f9a9f473911": {
+      "nodeId": "zylo-4f9a9f473911",
+      "filePath": "src/components/ui/card.tsx",
+      "astPathIndex": 4,
+      "locStart": {
+        "line": 63,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 63,
+        "column": 69
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-d45d55d4d116": {
+      "nodeId": "zylo-d45d55d4d116",
+      "filePath": "src/components/ui/card.tsx",
+      "astPathIndex": 5,
+      "locStart": {
+        "line": 71,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 75,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-395d35f76518": {
+      "nodeId": "zylo-395d35f76518",
+      "filePath": "src/components/ui/carousel.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 122,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 145,
+        "column": 34
+      },
+      "kind": "container",
+      "tagName": "Provider",
+      "capabilities": 247
+    },
+    "zylo-463b086520d9": {
+      "nodeId": "zylo-463b086520d9",
+      "filePath": "src/components/ui/carousel.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 135,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 144,
+        "column": 15
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-b2afe6674296": {
+      "nodeId": "zylo-b2afe6674296",
+      "filePath": "src/components/ui/carousel.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 158,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 168,
+        "column": 11
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-b0ccbcb9d4ba": {
+      "nodeId": "zylo-b0ccbcb9d4ba",
+      "filePath": "src/components/ui/carousel.tsx",
+      "astPathIndex": 3,
+      "locStart": {
+        "line": 159,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 167,
+        "column": 9
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-f5812e65eef4": {
+      "nodeId": "zylo-f5812e65eef4",
+      "filePath": "src/components/ui/carousel.tsx",
+      "astPathIndex": 4,
+      "locStart": {
+        "line": 180,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 190,
+        "column": 7
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-59cb5dedf478": {
+      "nodeId": "zylo-59cb5dedf478",
+      "filePath": "src/components/ui/carousel.tsx",
+      "astPathIndex": 5,
+      "locStart": {
+        "line": 202,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 219,
+        "column": 14
+      },
+      "kind": "button",
+      "tagName": "Button",
+      "capabilities": 126
+    },
+    "zylo-b5bcf550c449": {
+      "nodeId": "zylo-b5bcf550c449",
+      "filePath": "src/components/ui/carousel.tsx",
+      "astPathIndex": 6,
+      "locStart": {
+        "line": 217,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 217,
+        "column": 40
+      },
+      "kind": "icon",
+      "tagName": "ArrowLeft",
+      "capabilities": 86
+    },
+    "zylo-a70a54f67d39": {
+      "nodeId": "zylo-a70a54f67d39",
+      "filePath": "src/components/ui/carousel.tsx",
+      "astPathIndex": 7,
+      "locStart": {
+        "line": 218,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 218,
+        "column": 54
+      },
+      "kind": "text",
+      "tagName": "span",
+      "capabilities": 282
+    },
+    "zylo-0396cd3abca6": {
+      "nodeId": "zylo-0396cd3abca6",
+      "filePath": "src/components/ui/carousel.tsx",
+      "astPathIndex": 8,
+      "locStart": {
+        "line": 231,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 248,
+        "column": 14
+      },
+      "kind": "button",
+      "tagName": "Button",
+      "capabilities": 126
+    },
+    "zylo-50c634761784": {
+      "nodeId": "zylo-50c634761784",
+      "filePath": "src/components/ui/carousel.tsx",
+      "astPathIndex": 9,
+      "locStart": {
+        "line": 246,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 246,
+        "column": 41
+      },
+      "kind": "icon",
+      "tagName": "ArrowRight",
+      "capabilities": 86
+    },
+    "zylo-a0f8f2b52828": {
+      "nodeId": "zylo-a0f8f2b52828",
+      "filePath": "src/components/ui/carousel.tsx",
+      "astPathIndex": 10,
+      "locStart": {
+        "line": 247,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 247,
+        "column": 50
+      },
+      "kind": "text",
+      "tagName": "span",
+      "capabilities": 282
+    },
+    "zylo-1afa2fa3c88b": {
+      "nodeId": "zylo-1afa2fa3c88b",
+      "filePath": "src/components/ui/chart.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 49,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 64,
+        "column": 29
+      },
+      "kind": "container",
+      "tagName": "Provider",
+      "capabilities": 247
+    },
+    "zylo-6b4acd1b6d79": {
+      "nodeId": "zylo-6b4acd1b6d79",
+      "filePath": "src/components/ui/chart.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 50,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 63,
+        "column": 13
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-2e0f79b2f55b": {
+      "nodeId": "zylo-2e0f79b2f55b",
+      "filePath": "src/components/ui/chart.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 59,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 59,
+        "column": 52
+      },
+      "kind": "container",
+      "tagName": "ChartStyle",
+      "capabilities": 247
+    },
+    "zylo-9575c3369205": {
+      "nodeId": "zylo-9575c3369205",
+      "filePath": "src/components/ui/chart.tsx",
+      "astPathIndex": 3,
+      "locStart": {
+        "line": 60,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 62,
+        "column": 49
+      },
+      "kind": "container",
+      "tagName": "ResponsiveContainer",
+      "capabilities": 247
+    },
+    "zylo-9758d7c6fc94": {
+      "nodeId": "zylo-9758d7c6fc94",
+      "filePath": "src/components/ui/chart.tsx",
+      "astPathIndex": 4,
+      "locStart": {
+        "line": 79,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 98,
+        "column": 7
+      },
+      "kind": "container",
+      "tagName": "style",
+      "componentName": "ChartStyle",
+      "capabilities": 247
+    },
+    "zylo-607a464479af": {
+      "nodeId": "zylo-607a464479af",
+      "filePath": "src/components/ui/chart.tsx",
+      "astPathIndex": 5,
+      "locStart": {
+        "line": 158,
+        "column": 11
+      },
+      "locEnd": {
+        "line": 160,
+        "column": 17
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-be68e01ae910": {
+      "nodeId": "zylo-be68e01ae910",
+      "filePath": "src/components/ui/chart.tsx",
+      "astPathIndex": 6,
+      "locStart": {
+        "line": 168,
+        "column": 14
+      },
+      "locEnd": {
+        "line": 168,
+        "column": 78
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-a7eec3e69615": {
+      "nodeId": "zylo-a7eec3e69615",
+      "filePath": "src/components/ui/chart.tsx",
+      "astPathIndex": 7,
+      "locStart": {
+        "line": 186,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 260,
+        "column": 13
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-c9cee629b862": {
+      "nodeId": "zylo-c9cee629b862",
+      "filePath": "src/components/ui/chart.tsx",
+      "astPathIndex": 8,
+      "locStart": {
+        "line": 194,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 259,
+        "column": 15
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-e141d878177c": {
+      "nodeId": "zylo-e141d878177c",
+      "filePath": "src/components/ui/chart.tsx",
+      "astPathIndex": 9,
+      "locStart": {
+        "line": 201,
+        "column": 15
+      },
+      "locEnd": {
+        "line": 256,
+        "column": 21
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-64fc47def006": {
+      "nodeId": "zylo-64fc47def006",
+      "filePath": "src/components/ui/chart.tsx",
+      "astPathIndex": 10,
+      "locStart": {
+        "line": 213,
+        "column": 23
+      },
+      "locEnd": {
+        "line": 213,
+        "column": 42
+      },
+      "kind": "container",
+      "tagName": "icon",
+      "capabilities": 247
+    },
+    "zylo-6b0d5e61cb81": {
+      "nodeId": "zylo-6b0d5e61cb81",
+      "filePath": "src/components/ui/chart.tsx",
+      "astPathIndex": 11,
+      "locStart": {
+        "line": 216,
+        "column": 25
+      },
+      "locEnd": {
+        "line": 233,
+        "column": 27
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-d0d1e2086d7a": {
+      "nodeId": "zylo-d0d1e2086d7a",
+      "filePath": "src/components/ui/chart.tsx",
+      "astPathIndex": 12,
+      "locStart": {
+        "line": 236,
+        "column": 21
+      },
+      "locEnd": {
+        "line": 253,
+        "column": 27
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-ac127085af9f": {
+      "nodeId": "zylo-ac127085af9f",
+      "filePath": "src/components/ui/chart.tsx",
+      "astPathIndex": 13,
+      "locStart": {
+        "line": 242,
+        "column": 23
+      },
+      "locEnd": {
+        "line": 247,
+        "column": 29
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-ba4b9ee097a5": {
+      "nodeId": "zylo-ba4b9ee097a5",
+      "filePath": "src/components/ui/chart.tsx",
+      "astPathIndex": 14,
+      "locStart": {
+        "line": 244,
+        "column": 25
+      },
+      "locEnd": {
+        "line": 246,
+        "column": 32
+      },
+      "kind": "text",
+      "tagName": "span",
+      "capabilities": 282
+    },
+    "zylo-032094e00aec": {
+      "nodeId": "zylo-032094e00aec",
+      "filePath": "src/components/ui/chart.tsx",
+      "astPathIndex": 15,
+      "locStart": {
+        "line": 249,
+        "column": 25
+      },
+      "locEnd": {
+        "line": 251,
+        "column": 32
+      },
+      "kind": "text",
+      "tagName": "span",
+      "capabilities": 282
+    },
+    "zylo-c6f89062f1e1": {
+      "nodeId": "zylo-c6f89062f1e1",
+      "filePath": "src/components/ui/chart.tsx",
+      "astPathIndex": 16,
+      "locStart": {
+        "line": 288,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 321,
+        "column": 13
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-09c0a442e2e0": {
+      "nodeId": "zylo-09c0a442e2e0",
+      "filePath": "src/components/ui/chart.tsx",
+      "astPathIndex": 17,
+      "locStart": {
+        "line": 301,
+        "column": 13
+      },
+      "locEnd": {
+        "line": 318,
+        "column": 19
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-4766fde0e4af": {
+      "nodeId": "zylo-4766fde0e4af",
+      "filePath": "src/components/ui/chart.tsx",
+      "astPathIndex": 18,
+      "locStart": {
+        "line": 308,
+        "column": 17
+      },
+      "locEnd": {
+        "line": 308,
+        "column": 36
+      },
+      "kind": "container",
+      "tagName": "icon",
+      "capabilities": 247
+    },
+    "zylo-60fac3fea9cd": {
+      "nodeId": "zylo-60fac3fea9cd",
+      "filePath": "src/components/ui/chart.tsx",
+      "astPathIndex": 19,
+      "locStart": {
+        "line": 310,
+        "column": 17
+      },
+      "locEnd": {
+        "line": 315,
+        "column": 19
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-af50beeb5a0e": {
+      "nodeId": "zylo-af50beeb5a0e",
+      "filePath": "src/components/ui/checkbox.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 11,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 24,
+        "column": 28
+      },
+      "kind": "container",
+      "tagName": "Root",
+      "capabilities": 247
+    },
+    "zylo-6df3f41e1d11": {
+      "nodeId": "zylo-6df3f41e1d11",
+      "filePath": "src/components/ui/checkbox.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 19,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 23,
+        "column": 35
+      },
+      "kind": "container",
+      "tagName": "Indicator",
+      "capabilities": 247
+    },
+    "zylo-2b7c3aaf7faf": {
+      "nodeId": "zylo-2b7c3aaf7faf",
+      "filePath": "src/components/ui/checkbox.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 22,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 22,
+        "column": 36
+      },
+      "kind": "icon",
+      "tagName": "Check",
+      "capabilities": 86
+    },
+    "zylo-d002f1420a49": {
+      "nodeId": "zylo-d002f1420a49",
+      "filePath": "src/components/ui/command.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 13,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 20,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "CommandPrimitive",
+      "capabilities": 247
+    },
+    "zylo-eef4b3baa439": {
+      "nodeId": "zylo-eef4b3baa439",
+      "filePath": "src/components/ui/command.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 28,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 34,
+        "column": 14
+      },
+      "kind": "container",
+      "tagName": "Dialog",
+      "componentName": "CommandDialog",
+      "capabilities": 247
+    },
+    "zylo-90f9698fcb63": {
+      "nodeId": "zylo-90f9698fcb63",
+      "filePath": "src/components/ui/command.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 29,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 33,
+        "column": 23
+      },
+      "kind": "container",
+      "tagName": "DialogContent",
+      "componentName": "CommandDialog",
+      "capabilities": 247
+    },
+    "zylo-177126990020": {
+      "nodeId": "zylo-177126990020",
+      "filePath": "src/components/ui/command.tsx",
+      "astPathIndex": 3,
+      "locStart": {
+        "line": 30,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 32,
+        "column": 19
+      },
+      "kind": "container",
+      "tagName": "Command",
+      "componentName": "CommandDialog",
+      "capabilities": 247
+    },
+    "zylo-b7395ab87b93": {
+      "nodeId": "zylo-b7395ab87b93",
+      "filePath": "src/components/ui/command.tsx",
+      "astPathIndex": 4,
+      "locStart": {
+        "line": 42,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 52,
+        "column": 9
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-178fe070a904": {
+      "nodeId": "zylo-178fe070a904",
+      "filePath": "src/components/ui/command.tsx",
+      "astPathIndex": 5,
+      "locStart": {
+        "line": 43,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 43,
+        "column": 60
+      },
+      "kind": "icon",
+      "tagName": "Search",
+      "capabilities": 86
+    },
+    "zylo-41be83aea97d": {
+      "nodeId": "zylo-41be83aea97d",
+      "filePath": "src/components/ui/command.tsx",
+      "astPathIndex": 6,
+      "locStart": {
+        "line": 44,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 51,
+        "column": 7
+      },
+      "kind": "input",
+      "tagName": "Input",
+      "capabilities": 63
+    },
+    "zylo-281d6ac00110": {
+      "nodeId": "zylo-281d6ac00110",
+      "filePath": "src/components/ui/command.tsx",
+      "astPathIndex": 7,
+      "locStart": {
+        "line": 61,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 65,
+        "column": 5
+      },
+      "kind": "list",
+      "tagName": "List",
+      "capabilities": 59
+    },
+    "zylo-b92a726593f9": {
+      "nodeId": "zylo-b92a726593f9",
+      "filePath": "src/components/ui/command.tsx",
+      "astPathIndex": 8,
+      "locStart": {
+        "line": 74,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 78,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "Empty",
+      "capabilities": 247
+    },
+    "zylo-a27dfe12b651": {
+      "nodeId": "zylo-a27dfe12b651",
+      "filePath": "src/components/ui/command.tsx",
+      "astPathIndex": 9,
+      "locStart": {
+        "line": 87,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 94,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "Group",
+      "capabilities": 247
+    },
+    "zylo-c3ae9cebfc49": {
+      "nodeId": "zylo-c3ae9cebfc49",
+      "filePath": "src/components/ui/command.tsx",
+      "astPathIndex": 10,
+      "locStart": {
+        "line": 103,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 107,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "Separator",
+      "capabilities": 247
+    },
+    "zylo-6e4f09c8d202": {
+      "nodeId": "zylo-6e4f09c8d202",
+      "filePath": "src/components/ui/command.tsx",
+      "astPathIndex": 11,
+      "locStart": {
+        "line": 115,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 122,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "Item",
+      "capabilities": 247
+    },
+    "zylo-89a558f5921f": {
+      "nodeId": "zylo-89a558f5921f",
+      "filePath": "src/components/ui/command.tsx",
+      "astPathIndex": 12,
+      "locStart": {
+        "line": 132,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 138,
+        "column": 7
+      },
+      "kind": "text",
+      "tagName": "span",
+      "componentName": "CommandShortcut",
+      "capabilities": 282
+    },
+    "zylo-504bd869a5ed": {
+      "nodeId": "zylo-504bd869a5ed",
+      "filePath": "src/components/ui/context-menu.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 25,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 36,
+        "column": 37
+      },
+      "kind": "container",
+      "tagName": "SubTrigger",
+      "capabilities": 247
+    },
+    "zylo-91230dfe29e1": {
+      "nodeId": "zylo-91230dfe29e1",
+      "filePath": "src/components/ui/context-menu.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 35,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 35,
+        "column": 49
+      },
+      "kind": "icon",
+      "tagName": "ChevronRight",
+      "capabilities": 86
+    },
+    "zylo-a934f5a0006a": {
+      "nodeId": "zylo-a934f5a0006a",
+      "filePath": "src/components/ui/context-menu.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 44,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 51,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "SubContent",
+      "capabilities": 247
+    },
+    "zylo-7b3eaae632c9": {
+      "nodeId": "zylo-7b3eaae632c9",
+      "filePath": "src/components/ui/context-menu.tsx",
+      "astPathIndex": 3,
+      "locStart": {
+        "line": 59,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 68,
+        "column": 33
+      },
+      "kind": "container",
+      "tagName": "Portal",
+      "capabilities": 247
+    },
+    "zylo-bf74363ee529": {
+      "nodeId": "zylo-bf74363ee529",
+      "filePath": "src/components/ui/context-menu.tsx",
+      "astPathIndex": 4,
+      "locStart": {
+        "line": 60,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 67,
+        "column": 7
+      },
+      "kind": "container",
+      "tagName": "Content",
+      "capabilities": 247
+    },
+    "zylo-e27c580b5919": {
+      "nodeId": "zylo-e27c580b5919",
+      "filePath": "src/components/ui/context-menu.tsx",
+      "astPathIndex": 5,
+      "locStart": {
+        "line": 78,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 86,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "Item",
+      "capabilities": 247
+    },
+    "zylo-b9b7715e4012": {
+      "nodeId": "zylo-b9b7715e4012",
+      "filePath": "src/components/ui/context-menu.tsx",
+      "astPathIndex": 6,
+      "locStart": {
+        "line": 94,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 109,
+        "column": 39
+      },
+      "kind": "container",
+      "tagName": "CheckboxItem",
+      "capabilities": 247
+    },
+    "zylo-c9b63c67dcad": {
+      "nodeId": "zylo-c9b63c67dcad",
+      "filePath": "src/components/ui/context-menu.tsx",
+      "astPathIndex": 7,
+      "locStart": {
+        "line": 103,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 107,
+        "column": 12
+      },
+      "kind": "text",
+      "tagName": "span",
+      "capabilities": 282
+    },
+    "zylo-1d9828ca4981": {
+      "nodeId": "zylo-1d9828ca4981",
+      "filePath": "src/components/ui/context-menu.tsx",
+      "astPathIndex": 8,
+      "locStart": {
+        "line": 104,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 106,
+        "column": 44
+      },
+      "kind": "container",
+      "tagName": "ItemIndicator",
+      "capabilities": 247
+    },
+    "zylo-cdadd0c273ed": {
+      "nodeId": "zylo-cdadd0c273ed",
+      "filePath": "src/components/ui/context-menu.tsx",
+      "astPathIndex": 9,
+      "locStart": {
+        "line": 105,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 105,
+        "column": 38
+      },
+      "kind": "icon",
+      "tagName": "Check",
+      "capabilities": 86
+    },
+    "zylo-eec8f12f0093": {
+      "nodeId": "zylo-eec8f12f0093",
+      "filePath": "src/components/ui/context-menu.tsx",
+      "astPathIndex": 10,
+      "locStart": {
+        "line": 118,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 132,
+        "column": 36
+      },
+      "kind": "container",
+      "tagName": "RadioItem",
+      "capabilities": 247
+    },
+    "zylo-7fec9b0389dc": {
+      "nodeId": "zylo-7fec9b0389dc",
+      "filePath": "src/components/ui/context-menu.tsx",
+      "astPathIndex": 11,
+      "locStart": {
+        "line": 126,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 130,
+        "column": 12
+      },
+      "kind": "text",
+      "tagName": "span",
+      "capabilities": 282
+    },
+    "zylo-b0e05ad20b36": {
+      "nodeId": "zylo-b0e05ad20b36",
+      "filePath": "src/components/ui/context-menu.tsx",
+      "astPathIndex": 12,
+      "locStart": {
+        "line": 127,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 129,
+        "column": 44
+      },
+      "kind": "container",
+      "tagName": "ItemIndicator",
+      "capabilities": 247
+    },
+    "zylo-3e1e53f10267": {
+      "nodeId": "zylo-3e1e53f10267",
+      "filePath": "src/components/ui/context-menu.tsx",
+      "astPathIndex": 13,
+      "locStart": {
+        "line": 128,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 128,
+        "column": 52
+      },
+      "kind": "icon",
+      "tagName": "Circle",
+      "capabilities": 86
+    },
+    "zylo-32a29c76b203": {
+      "nodeId": "zylo-32a29c76b203",
+      "filePath": "src/components/ui/context-menu.tsx",
+      "astPathIndex": 14,
+      "locStart": {
+        "line": 142,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 150,
+        "column": 5
+      },
+      "kind": "text",
+      "tagName": "Label",
+      "capabilities": 282
+    },
+    "zylo-45ca3919c157": {
+      "nodeId": "zylo-45ca3919c157",
+      "filePath": "src/components/ui/context-menu.tsx",
+      "astPathIndex": 15,
+      "locStart": {
+        "line": 158,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 162,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "Separator",
+      "capabilities": 247
+    },
+    "zylo-4526e9bef3b6": {
+      "nodeId": "zylo-4526e9bef3b6",
+      "filePath": "src/components/ui/context-menu.tsx",
+      "astPathIndex": 16,
+      "locStart": {
+        "line": 171,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 177,
+        "column": 7
+      },
+      "kind": "text",
+      "tagName": "span",
+      "componentName": "ContextMenuShortcut",
+      "capabilities": 282
+    },
+    "zylo-c8dd405934fc": {
+      "nodeId": "zylo-c8dd405934fc",
+      "filePath": "src/components/ui/dialog.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 19,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 26,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "Overlay",
+      "capabilities": 247
+    },
+    "zylo-2f4157b24a01": {
+      "nodeId": "zylo-2f4157b24a01",
+      "filePath": "src/components/ui/dialog.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 34,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 50,
+        "column": 18
+      },
+      "kind": "container",
+      "tagName": "DialogPortal",
+      "capabilities": 247
+    },
+    "zylo-f50fbedb825c": {
+      "nodeId": "zylo-f50fbedb825c",
+      "filePath": "src/components/ui/dialog.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 35,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 35,
+        "column": 22
+      },
+      "kind": "container",
+      "tagName": "DialogOverlay",
+      "capabilities": 247
+    },
+    "zylo-fae076a79e8c": {
+      "nodeId": "zylo-fae076a79e8c",
+      "filePath": "src/components/ui/dialog.tsx",
+      "astPathIndex": 3,
+      "locStart": {
+        "line": 36,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 49,
+        "column": 31
+      },
+      "kind": "container",
+      "tagName": "Content",
+      "capabilities": 247
+    },
+    "zylo-84483eddf39a": {
+      "nodeId": "zylo-84483eddf39a",
+      "filePath": "src/components/ui/dialog.tsx",
+      "astPathIndex": 4,
+      "locStart": {
+        "line": 45,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 48,
+        "column": 31
+      },
+      "kind": "container",
+      "tagName": "Close",
+      "capabilities": 247
+    },
+    "zylo-a6456566f640": {
+      "nodeId": "zylo-a6456566f640",
+      "filePath": "src/components/ui/dialog.tsx",
+      "astPathIndex": 5,
+      "locStart": {
+        "line": 46,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 46,
+        "column": 34
+      },
+      "kind": "icon",
+      "tagName": "X",
+      "capabilities": 86
+    },
+    "zylo-35d698d8267d": {
+      "nodeId": "zylo-35d698d8267d",
+      "filePath": "src/components/ui/dialog.tsx",
+      "astPathIndex": 6,
+      "locStart": {
+        "line": 47,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 47,
+        "column": 47
+      },
+      "kind": "text",
+      "tagName": "span",
+      "capabilities": 282
+    },
+    "zylo-44a7a0a2ff36": {
+      "nodeId": "zylo-44a7a0a2ff36",
+      "filePath": "src/components/ui/dialog.tsx",
+      "astPathIndex": 7,
+      "locStart": {
+        "line": 58,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 64,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "DialogHeader",
+      "capabilities": 247
+    },
+    "zylo-d548afb5268f": {
+      "nodeId": "zylo-d548afb5268f",
+      "filePath": "src/components/ui/dialog.tsx",
+      "astPathIndex": 8,
+      "locStart": {
+        "line": 72,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 78,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "DialogFooter",
+      "capabilities": 247
+    },
+    "zylo-c32611b53ee5": {
+      "nodeId": "zylo-c32611b53ee5",
+      "filePath": "src/components/ui/dialog.tsx",
+      "astPathIndex": 9,
+      "locStart": {
+        "line": 86,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 93,
+        "column": 5
+      },
+      "kind": "text",
+      "tagName": "Title",
+      "capabilities": 282
+    },
+    "zylo-deb8622ab8bf": {
+      "nodeId": "zylo-deb8622ab8bf",
+      "filePath": "src/components/ui/dialog.tsx",
+      "astPathIndex": 10,
+      "locStart": {
+        "line": 101,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 105,
+        "column": 5
+      },
+      "kind": "text",
+      "tagName": "Description",
+      "capabilities": 282
+    },
+    "zylo-6adc58f9072a": {
+      "nodeId": "zylo-6adc58f9072a",
+      "filePath": "src/components/ui/drawer.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 10,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 13,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "Root",
+      "componentName": "Drawer",
+      "capabilities": 247
+    },
+    "zylo-5fc549024eb8": {
+      "nodeId": "zylo-5fc549024eb8",
+      "filePath": "src/components/ui/drawer.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 27,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 31,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "Overlay",
+      "capabilities": 247
+    },
+    "zylo-abfe1515170b": {
+      "nodeId": "zylo-abfe1515170b",
+      "filePath": "src/components/ui/drawer.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 39,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 52,
+        "column": 18
+      },
+      "kind": "container",
+      "tagName": "DrawerPortal",
+      "capabilities": 247
+    },
+    "zylo-1be48244af1e": {
+      "nodeId": "zylo-1be48244af1e",
+      "filePath": "src/components/ui/drawer.tsx",
+      "astPathIndex": 3,
+      "locStart": {
+        "line": 40,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 40,
+        "column": 22
+      },
+      "kind": "container",
+      "tagName": "DrawerOverlay",
+      "capabilities": 247
+    },
+    "zylo-7d7129c2a2bd": {
+      "nodeId": "zylo-7d7129c2a2bd",
+      "filePath": "src/components/ui/drawer.tsx",
+      "astPathIndex": 4,
+      "locStart": {
+        "line": 41,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 51,
+        "column": 31
+      },
+      "kind": "container",
+      "tagName": "Content",
+      "capabilities": 247
+    },
+    "zylo-43773d5212d5": {
+      "nodeId": "zylo-43773d5212d5",
+      "filePath": "src/components/ui/drawer.tsx",
+      "astPathIndex": 5,
+      "locStart": {
+        "line": 49,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 49,
+        "column": 75
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-c93bea766e96": {
+      "nodeId": "zylo-c93bea766e96",
+      "filePath": "src/components/ui/drawer.tsx",
+      "astPathIndex": 6,
+      "locStart": {
+        "line": 60,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 63,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "DrawerHeader",
+      "capabilities": 247
+    },
+    "zylo-356f61da0f76": {
+      "nodeId": "zylo-356f61da0f76",
+      "filePath": "src/components/ui/drawer.tsx",
+      "astPathIndex": 7,
+      "locStart": {
+        "line": 71,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 74,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "DrawerFooter",
+      "capabilities": 247
+    },
+    "zylo-40e4f39e99e7": {
+      "nodeId": "zylo-40e4f39e99e7",
+      "filePath": "src/components/ui/drawer.tsx",
+      "astPathIndex": 8,
+      "locStart": {
+        "line": 82,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 89,
+        "column": 5
+      },
+      "kind": "text",
+      "tagName": "Title",
+      "capabilities": 282
+    },
+    "zylo-83fa3322f145": {
+      "nodeId": "zylo-83fa3322f145",
+      "filePath": "src/components/ui/drawer.tsx",
+      "astPathIndex": 9,
+      "locStart": {
+        "line": 97,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 101,
+        "column": 5
+      },
+      "kind": "text",
+      "tagName": "Description",
+      "capabilities": 282
+    },
+    "zylo-262d8ad993ad": {
+      "nodeId": "zylo-262d8ad993ad",
+      "filePath": "src/components/ui/dropdown-menu.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 25,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 36,
+        "column": 38
+      },
+      "kind": "container",
+      "tagName": "SubTrigger",
+      "capabilities": 247
+    },
+    "zylo-63e1b4ae2442": {
+      "nodeId": "zylo-63e1b4ae2442",
+      "filePath": "src/components/ui/dropdown-menu.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 35,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 35,
+        "column": 49
+      },
+      "kind": "icon",
+      "tagName": "ChevronRight",
+      "capabilities": 86
+    },
+    "zylo-945e155eb35f": {
+      "nodeId": "zylo-945e155eb35f",
+      "filePath": "src/components/ui/dropdown-menu.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 45,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 52,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "SubContent",
+      "capabilities": 247
+    },
+    "zylo-3a6a6234cf03": {
+      "nodeId": "zylo-3a6a6234cf03",
+      "filePath": "src/components/ui/dropdown-menu.tsx",
+      "astPathIndex": 3,
+      "locStart": {
+        "line": 61,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 71,
+        "column": 34
+      },
+      "kind": "container",
+      "tagName": "Portal",
+      "capabilities": 247
+    },
+    "zylo-7fc92684744f": {
+      "nodeId": "zylo-7fc92684744f",
+      "filePath": "src/components/ui/dropdown-menu.tsx",
+      "astPathIndex": 4,
+      "locStart": {
+        "line": 62,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 70,
+        "column": 7
+      },
+      "kind": "container",
+      "tagName": "Content",
+      "capabilities": 247
+    },
+    "zylo-cd4bff18def0": {
+      "nodeId": "zylo-cd4bff18def0",
+      "filePath": "src/components/ui/dropdown-menu.tsx",
+      "astPathIndex": 5,
+      "locStart": {
+        "line": 81,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 89,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "Item",
+      "capabilities": 247
+    },
+    "zylo-38e99eac95dd": {
+      "nodeId": "zylo-38e99eac95dd",
+      "filePath": "src/components/ui/dropdown-menu.tsx",
+      "astPathIndex": 6,
+      "locStart": {
+        "line": 97,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 112,
+        "column": 40
+      },
+      "kind": "container",
+      "tagName": "CheckboxItem",
+      "capabilities": 247
+    },
+    "zylo-19fea6353009": {
+      "nodeId": "zylo-19fea6353009",
+      "filePath": "src/components/ui/dropdown-menu.tsx",
+      "astPathIndex": 7,
+      "locStart": {
+        "line": 106,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 110,
+        "column": 12
+      },
+      "kind": "text",
+      "tagName": "span",
+      "capabilities": 282
+    },
+    "zylo-5cced73f21f4": {
+      "nodeId": "zylo-5cced73f21f4",
+      "filePath": "src/components/ui/dropdown-menu.tsx",
+      "astPathIndex": 8,
+      "locStart": {
+        "line": 107,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 109,
+        "column": 45
+      },
+      "kind": "container",
+      "tagName": "ItemIndicator",
+      "capabilities": 247
+    },
+    "zylo-c16696d2e625": {
+      "nodeId": "zylo-c16696d2e625",
+      "filePath": "src/components/ui/dropdown-menu.tsx",
+      "astPathIndex": 9,
+      "locStart": {
+        "line": 108,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 108,
+        "column": 38
+      },
+      "kind": "icon",
+      "tagName": "Check",
+      "capabilities": 86
+    },
+    "zylo-197ca5561d39": {
+      "nodeId": "zylo-197ca5561d39",
+      "filePath": "src/components/ui/dropdown-menu.tsx",
+      "astPathIndex": 10,
+      "locStart": {
+        "line": 121,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 135,
+        "column": 37
+      },
+      "kind": "container",
+      "tagName": "RadioItem",
+      "capabilities": 247
+    },
+    "zylo-21101d7555be": {
+      "nodeId": "zylo-21101d7555be",
+      "filePath": "src/components/ui/dropdown-menu.tsx",
+      "astPathIndex": 11,
+      "locStart": {
+        "line": 129,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 133,
+        "column": 12
+      },
+      "kind": "text",
+      "tagName": "span",
+      "capabilities": 282
+    },
+    "zylo-d33f798d0f90": {
+      "nodeId": "zylo-d33f798d0f90",
+      "filePath": "src/components/ui/dropdown-menu.tsx",
+      "astPathIndex": 12,
+      "locStart": {
+        "line": 130,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 132,
+        "column": 45
+      },
+      "kind": "container",
+      "tagName": "ItemIndicator",
+      "capabilities": 247
+    },
+    "zylo-c4e10edf9a30": {
+      "nodeId": "zylo-c4e10edf9a30",
+      "filePath": "src/components/ui/dropdown-menu.tsx",
+      "astPathIndex": 13,
+      "locStart": {
+        "line": 131,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 131,
+        "column": 52
+      },
+      "kind": "icon",
+      "tagName": "Circle",
+      "capabilities": 86
+    },
+    "zylo-911b59a6e00e": {
+      "nodeId": "zylo-911b59a6e00e",
+      "filePath": "src/components/ui/dropdown-menu.tsx",
+      "astPathIndex": 14,
+      "locStart": {
+        "line": 145,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 153,
+        "column": 5
+      },
+      "kind": "text",
+      "tagName": "Label",
+      "capabilities": 282
+    },
+    "zylo-45c6da17a1f1": {
+      "nodeId": "zylo-45c6da17a1f1",
+      "filePath": "src/components/ui/dropdown-menu.tsx",
+      "astPathIndex": 15,
+      "locStart": {
+        "line": 161,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 165,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "Separator",
+      "capabilities": 247
+    },
+    "zylo-9b01dee482ec": {
+      "nodeId": "zylo-9b01dee482ec",
+      "filePath": "src/components/ui/dropdown-menu.tsx",
+      "astPathIndex": 16,
+      "locStart": {
+        "line": 174,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 177,
+        "column": 7
+      },
+      "kind": "text",
+      "tagName": "span",
+      "componentName": "DropdownMenuShortcut",
+      "capabilities": 282
+    },
+    "zylo-d034e83f4894": {
+      "nodeId": "zylo-d034e83f4894",
+      "filePath": "src/components/ui/form.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 36,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 38,
+        "column": 33
+      },
+      "kind": "input",
+      "tagName": "Provider",
+      "componentName": "FormField",
+      "capabilities": 63
+    },
+    "zylo-5e4a1c94f5cf": {
+      "nodeId": "zylo-5e4a1c94f5cf",
+      "filePath": "src/components/ui/form.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 37,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 37,
+        "column": 32
+      },
+      "kind": "input",
+      "tagName": "Controller",
+      "componentName": "FormField",
+      "capabilities": 63
+    },
+    "zylo-4ae3d02c0090": {
+      "nodeId": "zylo-4ae3d02c0090",
+      "filePath": "src/components/ui/form.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 80,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 82,
+        "column": 32
+      },
+      "kind": "container",
+      "tagName": "Provider",
+      "capabilities": 247
+    },
+    "zylo-af1e4c79cc3e": {
+      "nodeId": "zylo-af1e4c79cc3e",
+      "filePath": "src/components/ui/form.tsx",
+      "astPathIndex": 3,
+      "locStart": {
+        "line": 81,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 81,
+        "column": 74
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-32b41889b6ca": {
+      "nodeId": "zylo-32b41889b6ca",
+      "filePath": "src/components/ui/form.tsx",
+      "astPathIndex": 4,
+      "locStart": {
+        "line": 94,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 99,
+        "column": 7
+      },
+      "kind": "text",
+      "tagName": "Label",
+      "capabilities": 282
+    },
+    "zylo-7ea3e5b34a86": {
+      "nodeId": "zylo-7ea3e5b34a86",
+      "filePath": "src/components/ui/form.tsx",
+      "astPathIndex": 5,
+      "locStart": {
+        "line": 111,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 121,
+        "column": 7
+      },
+      "kind": "container",
+      "tagName": "Slot",
+      "capabilities": 247
+    },
+    "zylo-ef3b47c8dc31": {
+      "nodeId": "zylo-ef3b47c8dc31",
+      "filePath": "src/components/ui/form.tsx",
+      "astPathIndex": 6,
+      "locStart": {
+        "line": 133,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 138,
+        "column": 7
+      },
+      "kind": "text",
+      "tagName": "p",
+      "capabilities": 282
+    },
+    "zylo-9eb146a62e9a": {
+      "nodeId": "zylo-9eb146a62e9a",
+      "filePath": "src/components/ui/form.tsx",
+      "astPathIndex": 7,
+      "locStart": {
+        "line": 155,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 162,
+        "column": 9
+      },
+      "kind": "text",
+      "tagName": "p",
+      "capabilities": 282
+    },
+    "zylo-2fafb5bfbe85": {
+      "nodeId": "zylo-2fafb5bfbe85",
+      "filePath": "src/components/ui/hover-card.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 14,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 23,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "Content",
+      "capabilities": 247
+    },
+    "zylo-a8011fb296b7": {
+      "nodeId": "zylo-a8011fb296b7",
+      "filePath": "src/components/ui/input-otp.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 11,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 19,
+        "column": 5
+      },
+      "kind": "input",
+      "tagName": "OTPInput",
+      "capabilities": 63
+    },
+    "zylo-915e1fd27135": {
+      "nodeId": "zylo-915e1fd27135",
+      "filePath": "src/components/ui/input-otp.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 27,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 27,
+        "column": 78
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-dc3062d731f1": {
+      "nodeId": "zylo-dc3062d731f1",
+      "filePath": "src/components/ui/input-otp.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 39,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 54,
+        "column": 11
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-512d7d183975": {
+      "nodeId": "zylo-512d7d183975",
+      "filePath": "src/components/ui/input-otp.tsx",
+      "astPathIndex": 3,
+      "locStart": {
+        "line": 50,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 52,
+        "column": 15
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-34cacad2648b": {
+      "nodeId": "zylo-34cacad2648b",
+      "filePath": "src/components/ui/input-otp.tsx",
+      "astPathIndex": 4,
+      "locStart": {
+        "line": 51,
+        "column": 11
+      },
+      "locEnd": {
+        "line": 51,
+        "column": 87
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-a82dab4307f6": {
+      "nodeId": "zylo-a82dab4307f6",
+      "filePath": "src/components/ui/input-otp.tsx",
+      "astPathIndex": 5,
+      "locStart": {
+        "line": 63,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 65,
+        "column": 9
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-56437095be65": {
+      "nodeId": "zylo-56437095be65",
+      "filePath": "src/components/ui/input-otp.tsx",
+      "astPathIndex": 6,
+      "locStart": {
+        "line": 64,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 64,
+        "column": 12
+      },
+      "kind": "icon",
+      "tagName": "Dot",
+      "capabilities": 86
+    },
+    "zylo-6ce7c95e74d2": {
+      "nodeId": "zylo-6ce7c95e74d2",
+      "filePath": "src/components/ui/input.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 8,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 16,
+        "column": 9
+      },
+      "kind": "input",
+      "tagName": "input",
+      "capabilities": 63
+    },
+    "zylo-1efb608ba35e": {
+      "nodeId": "zylo-1efb608ba35e",
+      "filePath": "src/components/ui/label.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 16,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 20,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "Root",
+      "capabilities": 247
+    },
+    "zylo-00b7bb9a484b": {
+      "nodeId": "zylo-00b7bb9a484b",
+      "filePath": "src/components/ui/menubar.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 21,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 28,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "Root",
+      "capabilities": 247
+    },
+    "zylo-ce20de817fc0": {
+      "nodeId": "zylo-ce20de817fc0",
+      "filePath": "src/components/ui/menubar.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 36,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 43,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "Trigger",
+      "capabilities": 247
+    },
+    "zylo-b917da7dc6e5": {
+      "nodeId": "zylo-b917da7dc6e5",
+      "filePath": "src/components/ui/menubar.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 53,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 64,
+        "column": 33
+      },
+      "kind": "container",
+      "tagName": "SubTrigger",
+      "capabilities": 247
+    },
+    "zylo-a6fc481a868a": {
+      "nodeId": "zylo-a6fc481a868a",
+      "filePath": "src/components/ui/menubar.tsx",
+      "astPathIndex": 3,
+      "locStart": {
+        "line": 63,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 63,
+        "column": 49
+      },
+      "kind": "icon",
+      "tagName": "ChevronRight",
+      "capabilities": 86
+    },
+    "zylo-bfa29033b3f0": {
+      "nodeId": "zylo-bfa29033b3f0",
+      "filePath": "src/components/ui/menubar.tsx",
+      "astPathIndex": 4,
+      "locStart": {
+        "line": 72,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 79,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "SubContent",
+      "capabilities": 247
+    },
+    "zylo-5a415f7f7aff": {
+      "nodeId": "zylo-5a415f7f7aff",
+      "filePath": "src/components/ui/menubar.tsx",
+      "astPathIndex": 5,
+      "locStart": {
+        "line": 91,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 103,
+        "column": 31
+      },
+      "kind": "container",
+      "tagName": "Portal",
+      "capabilities": 247
+    },
+    "zylo-abe55cf64f7c": {
+      "nodeId": "zylo-abe55cf64f7c",
+      "filePath": "src/components/ui/menubar.tsx",
+      "astPathIndex": 6,
+      "locStart": {
+        "line": 92,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 102,
+        "column": 9
+      },
+      "kind": "container",
+      "tagName": "Content",
+      "capabilities": 247
+    },
+    "zylo-49e7bc17ccb9": {
+      "nodeId": "zylo-49e7bc17ccb9",
+      "filePath": "src/components/ui/menubar.tsx",
+      "astPathIndex": 7,
+      "locStart": {
+        "line": 114,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 122,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "Item",
+      "capabilities": 247
+    },
+    "zylo-d199328577f9": {
+      "nodeId": "zylo-d199328577f9",
+      "filePath": "src/components/ui/menubar.tsx",
+      "astPathIndex": 8,
+      "locStart": {
+        "line": 130,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 145,
+        "column": 35
+      },
+      "kind": "container",
+      "tagName": "CheckboxItem",
+      "capabilities": 247
+    },
+    "zylo-c9dfc8b6db90": {
+      "nodeId": "zylo-c9dfc8b6db90",
+      "filePath": "src/components/ui/menubar.tsx",
+      "astPathIndex": 9,
+      "locStart": {
+        "line": 139,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 143,
+        "column": 12
+      },
+      "kind": "text",
+      "tagName": "span",
+      "capabilities": 282
+    },
+    "zylo-a50b6aa7fa35": {
+      "nodeId": "zylo-a50b6aa7fa35",
+      "filePath": "src/components/ui/menubar.tsx",
+      "astPathIndex": 10,
+      "locStart": {
+        "line": 140,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 142,
+        "column": 40
+      },
+      "kind": "container",
+      "tagName": "ItemIndicator",
+      "capabilities": 247
+    },
+    "zylo-3f0d14d4f72a": {
+      "nodeId": "zylo-3f0d14d4f72a",
+      "filePath": "src/components/ui/menubar.tsx",
+      "astPathIndex": 11,
+      "locStart": {
+        "line": 141,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 141,
+        "column": 38
+      },
+      "kind": "icon",
+      "tagName": "Check",
+      "capabilities": 86
+    },
+    "zylo-c2338e798f58": {
+      "nodeId": "zylo-c2338e798f58",
+      "filePath": "src/components/ui/menubar.tsx",
+      "astPathIndex": 12,
+      "locStart": {
+        "line": 153,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 167,
+        "column": 32
+      },
+      "kind": "container",
+      "tagName": "RadioItem",
+      "capabilities": 247
+    },
+    "zylo-d86fc3d9dc89": {
+      "nodeId": "zylo-d86fc3d9dc89",
+      "filePath": "src/components/ui/menubar.tsx",
+      "astPathIndex": 13,
+      "locStart": {
+        "line": 161,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 165,
+        "column": 12
+      },
+      "kind": "text",
+      "tagName": "span",
+      "capabilities": 282
+    },
+    "zylo-18f6efaf43a4": {
+      "nodeId": "zylo-18f6efaf43a4",
+      "filePath": "src/components/ui/menubar.tsx",
+      "astPathIndex": 14,
+      "locStart": {
+        "line": 162,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 164,
+        "column": 40
+      },
+      "kind": "container",
+      "tagName": "ItemIndicator",
+      "capabilities": 247
+    },
+    "zylo-5cbdee756090": {
+      "nodeId": "zylo-5cbdee756090",
+      "filePath": "src/components/ui/menubar.tsx",
+      "astPathIndex": 15,
+      "locStart": {
+        "line": 163,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 163,
+        "column": 52
+      },
+      "kind": "icon",
+      "tagName": "Circle",
+      "capabilities": 86
+    },
+    "zylo-49ebba5fe6c0": {
+      "nodeId": "zylo-49ebba5fe6c0",
+      "filePath": "src/components/ui/menubar.tsx",
+      "astPathIndex": 16,
+      "locStart": {
+        "line": 177,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 185,
+        "column": 5
+      },
+      "kind": "text",
+      "tagName": "Label",
+      "capabilities": 282
+    },
+    "zylo-5688a9db8e66": {
+      "nodeId": "zylo-5688a9db8e66",
+      "filePath": "src/components/ui/menubar.tsx",
+      "astPathIndex": 17,
+      "locStart": {
+        "line": 193,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 197,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "Separator",
+      "capabilities": 247
+    },
+    "zylo-29416beac502": {
+      "nodeId": "zylo-29416beac502",
+      "filePath": "src/components/ui/menubar.tsx",
+      "astPathIndex": 18,
+      "locStart": {
+        "line": 206,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 212,
+        "column": 7
+      },
+      "kind": "text",
+      "tagName": "span",
+      "componentName": "MenubarShortcut",
+      "capabilities": 282
+    },
+    "zylo-a59a162c9848": {
+      "nodeId": "zylo-a59a162c9848",
+      "filePath": "src/components/ui/navigation-menu.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 12,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 22,
+        "column": 34
+      },
+      "kind": "container",
+      "tagName": "Root",
+      "capabilities": 247
+    },
+    "zylo-6f84171773dd": {
+      "nodeId": "zylo-6f84171773dd",
+      "filePath": "src/components/ui/navigation-menu.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 21,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 21,
+        "column": 31
+      },
+      "kind": "container",
+      "tagName": "NavigationMenuViewport",
+      "capabilities": 247
+    },
+    "zylo-75a4c5c6f11e": {
+      "nodeId": "zylo-75a4c5c6f11e",
+      "filePath": "src/components/ui/navigation-menu.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 30,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 37,
+        "column": 5
+      },
+      "kind": "list",
+      "tagName": "List",
+      "capabilities": 59
+    },
+    "zylo-434f2e8bdaf4": {
+      "nodeId": "zylo-434f2e8bdaf4",
+      "filePath": "src/components/ui/navigation-menu.tsx",
+      "astPathIndex": 3,
+      "locStart": {
+        "line": 51,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 61,
+        "column": 37
+      },
+      "kind": "container",
+      "tagName": "Trigger",
+      "capabilities": 247
+    },
+    "zylo-a18aa4870412": {
+      "nodeId": "zylo-a18aa4870412",
+      "filePath": "src/components/ui/navigation-menu.tsx",
+      "astPathIndex": 4,
+      "locStart": {
+        "line": 57,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 60,
+        "column": 7
+      },
+      "kind": "icon",
+      "tagName": "ChevronDown",
+      "capabilities": 86
+    },
+    "zylo-ed0ccc042dc6": {
+      "nodeId": "zylo-ed0ccc042dc6",
+      "filePath": "src/components/ui/navigation-menu.tsx",
+      "astPathIndex": 5,
+      "locStart": {
+        "line": 69,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 76,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "Content",
+      "capabilities": 247
+    },
+    "zylo-ad810969e336": {
+      "nodeId": "zylo-ad810969e336",
+      "filePath": "src/components/ui/navigation-menu.tsx",
+      "astPathIndex": 6,
+      "locStart": {
+        "line": 86,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 95,
+        "column": 9
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-7544a25df197": {
+      "nodeId": "zylo-7544a25df197",
+      "filePath": "src/components/ui/navigation-menu.tsx",
+      "astPathIndex": 7,
+      "locStart": {
+        "line": 87,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 94,
+        "column": 7
+      },
+      "kind": "container",
+      "tagName": "Viewport",
+      "capabilities": 247
+    },
+    "zylo-da4e13e554c8": {
+      "nodeId": "zylo-da4e13e554c8",
+      "filePath": "src/components/ui/navigation-menu.tsx",
+      "astPathIndex": 8,
+      "locStart": {
+        "line": 104,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 113,
+        "column": 39
+      },
+      "kind": "container",
+      "tagName": "Indicator",
+      "capabilities": 247
+    },
+    "zylo-189ca407dcab": {
+      "nodeId": "zylo-189ca407dcab",
+      "filePath": "src/components/ui/navigation-menu.tsx",
+      "astPathIndex": 9,
+      "locStart": {
+        "line": 112,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 112,
+        "column": 95
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-bae109e0dc17": {
+      "nodeId": "zylo-bae109e0dc17",
+      "filePath": "src/components/ui/pagination.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 8,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 13,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "nav",
+      "componentName": "Pagination",
+      "capabilities": 247
+    },
+    "zylo-5a21975099f9": {
+      "nodeId": "zylo-5a21975099f9",
+      "filePath": "src/components/ui/pagination.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 21,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 25,
+        "column": 5
+      },
+      "kind": "list",
+      "tagName": "ul",
+      "capabilities": 59
+    },
+    "zylo-e446e7b5cc16": {
+      "nodeId": "zylo-e446e7b5cc16",
+      "filePath": "src/components/ui/pagination.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 33,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 33,
+        "column": 60
+      },
+      "kind": "list",
+      "tagName": "li",
+      "capabilities": 59
+    },
+    "zylo-713178a6f700": {
+      "nodeId": "zylo-713178a6f700",
+      "filePath": "src/components/ui/pagination.tsx",
+      "astPathIndex": 3,
+      "locStart": {
+        "line": 48,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 58,
+        "column": 5
+      },
+      "kind": "link",
+      "tagName": "a",
+      "componentName": "PaginationLink",
+      "capabilities": 26
+    },
+    "zylo-5caf12a667bd": {
+      "nodeId": "zylo-5caf12a667bd",
+      "filePath": "src/components/ui/pagination.tsx",
+      "astPathIndex": 4,
+      "locStart": {
+        "line": 66,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 74,
+        "column": 20
+      },
+      "kind": "container",
+      "tagName": "PaginationLink",
+      "componentName": "PaginationPrevious",
+      "capabilities": 247
+    },
+    "zylo-82d92a2a8dba": {
+      "nodeId": "zylo-82d92a2a8dba",
+      "filePath": "src/components/ui/pagination.tsx",
+      "astPathIndex": 5,
+      "locStart": {
+        "line": 72,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 72,
+        "column": 40
+      },
+      "kind": "icon",
+      "tagName": "ChevronLeft",
+      "componentName": "PaginationPrevious",
+      "capabilities": 86
+    },
+    "zylo-dcbc208e2ee6": {
+      "nodeId": "zylo-dcbc208e2ee6",
+      "filePath": "src/components/ui/pagination.tsx",
+      "astPathIndex": 6,
+      "locStart": {
+        "line": 73,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 73,
+        "column": 26
+      },
+      "kind": "text",
+      "tagName": "span",
+      "componentName": "PaginationPrevious",
+      "capabilities": 282
+    },
+    "zylo-f3c0528fd3af": {
+      "nodeId": "zylo-f3c0528fd3af",
+      "filePath": "src/components/ui/pagination.tsx",
+      "astPathIndex": 7,
+      "locStart": {
+        "line": 82,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 90,
+        "column": 20
+      },
+      "kind": "container",
+      "tagName": "PaginationLink",
+      "componentName": "PaginationNext",
+      "capabilities": 247
+    },
+    "zylo-7ff15ebd0419": {
+      "nodeId": "zylo-7ff15ebd0419",
+      "filePath": "src/components/ui/pagination.tsx",
+      "astPathIndex": 8,
+      "locStart": {
+        "line": 88,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 88,
+        "column": 22
+      },
+      "kind": "text",
+      "tagName": "span",
+      "componentName": "PaginationNext",
+      "capabilities": 282
+    },
+    "zylo-f69f609fbfb5": {
+      "nodeId": "zylo-f69f609fbfb5",
+      "filePath": "src/components/ui/pagination.tsx",
+      "astPathIndex": 9,
+      "locStart": {
+        "line": 89,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 89,
+        "column": 41
+      },
+      "kind": "icon",
+      "tagName": "ChevronRight",
+      "componentName": "PaginationNext",
+      "capabilities": 86
+    },
+    "zylo-d901925522aa": {
+      "nodeId": "zylo-d901925522aa",
+      "filePath": "src/components/ui/pagination.tsx",
+      "astPathIndex": 10,
+      "locStart": {
+        "line": 98,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 105,
+        "column": 10
+      },
+      "kind": "text",
+      "tagName": "span",
+      "componentName": "PaginationEllipsis",
+      "capabilities": 282
+    },
+    "zylo-80c83f4b2ccb": {
+      "nodeId": "zylo-80c83f4b2ccb",
+      "filePath": "src/components/ui/pagination.tsx",
+      "astPathIndex": 11,
+      "locStart": {
+        "line": 103,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 103,
+        "column": 43
+      },
+      "kind": "icon",
+      "tagName": "MoreHorizontal",
+      "componentName": "PaginationEllipsis",
+      "capabilities": 86
+    },
+    "zylo-d8996dfa94d5": {
+      "nodeId": "zylo-d8996dfa94d5",
+      "filePath": "src/components/ui/pagination.tsx",
+      "astPathIndex": 12,
+      "locStart": {
+        "line": 104,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 104,
+        "column": 48
+      },
+      "kind": "text",
+      "tagName": "span",
+      "componentName": "PaginationEllipsis",
+      "capabilities": 282
+    },
+    "zylo-cbe280e49f04": {
+      "nodeId": "zylo-cbe280e49f04",
+      "filePath": "src/components/ui/popover.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 14,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 25,
+        "column": 29
+      },
+      "kind": "container",
+      "tagName": "Portal",
+      "capabilities": 247
+    },
+    "zylo-3fc6ef0d9c48": {
+      "nodeId": "zylo-3fc6ef0d9c48",
+      "filePath": "src/components/ui/popover.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 15,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 24,
+        "column": 7
+      },
+      "kind": "container",
+      "tagName": "Content",
+      "capabilities": 247
+    },
+    "zylo-1673cd4abe01": {
+      "nodeId": "zylo-1673cd4abe01",
+      "filePath": "src/components/ui/progress.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 10,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 22,
+        "column": 28
+      },
+      "kind": "container",
+      "tagName": "Root",
+      "capabilities": 247
+    },
+    "zylo-5452d55baa1b": {
+      "nodeId": "zylo-5452d55baa1b",
+      "filePath": "src/components/ui/progress.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 18,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 21,
+        "column": 7
+      },
+      "kind": "container",
+      "tagName": "Indicator",
+      "capabilities": 247
+    },
+    "zylo-c2027dca8258": {
+      "nodeId": "zylo-c2027dca8258",
+      "filePath": "src/components/ui/radio-group.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 12,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 16,
+        "column": 7
+      },
+      "kind": "container",
+      "tagName": "Root",
+      "capabilities": 247
+    },
+    "zylo-8d1d6502b433": {
+      "nodeId": "zylo-8d1d6502b433",
+      "filePath": "src/components/ui/radio-group.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 26,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 37,
+        "column": 32
+      },
+      "kind": "container",
+      "tagName": "Item",
+      "capabilities": 247
+    },
+    "zylo-e91ba5ae1c82": {
+      "nodeId": "zylo-e91ba5ae1c82",
+      "filePath": "src/components/ui/radio-group.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 34,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 36,
+        "column": 39
+      },
+      "kind": "container",
+      "tagName": "Indicator",
+      "capabilities": 247
+    },
+    "zylo-e826d7a4c5e9": {
+      "nodeId": "zylo-e826d7a4c5e9",
+      "filePath": "src/components/ui/radio-group.tsx",
+      "astPathIndex": 3,
+      "locStart": {
+        "line": 35,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 35,
+        "column": 69
+      },
+      "kind": "icon",
+      "tagName": "Circle",
+      "capabilities": 86
+    },
+    "zylo-7e0e2c10751f": {
+      "nodeId": "zylo-7e0e2c10751f",
+      "filePath": "src/components/ui/resizable.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 10,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 16,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "PanelGroup",
+      "componentName": "ResizablePanelGroup",
+      "capabilities": 247
+    },
+    "zylo-d7bac84527f6": {
+      "nodeId": "zylo-d7bac84527f6",
+      "filePath": "src/components/ui/resizable.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 28,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 40,
+        "column": 42
+      },
+      "kind": "container",
+      "tagName": "PanelResizeHandle",
+      "componentName": "ResizableHandle",
+      "capabilities": 247
+    },
+    "zylo-5da9ace77207": {
+      "nodeId": "zylo-5da9ace77207",
+      "filePath": "src/components/ui/resizable.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 36,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 38,
+        "column": 13
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "ResizableHandle",
+      "capabilities": 247
+    },
+    "zylo-e7935b17b467": {
+      "nodeId": "zylo-e7935b17b467",
+      "filePath": "src/components/ui/resizable.tsx",
+      "astPathIndex": 3,
+      "locStart": {
+        "line": 37,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 37,
+        "column": 49
+      },
+      "kind": "icon",
+      "tagName": "GripVertical",
+      "componentName": "ResizableHandle",
+      "capabilities": 86
+    },
+    "zylo-9812bc00d688": {
+      "nodeId": "zylo-9812bc00d688",
+      "filePath": "src/components/ui/scroll-area.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 10,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 20,
+        "column": 30
+      },
+      "kind": "container",
+      "tagName": "Root",
+      "capabilities": 247
+    },
+    "zylo-255ff000a9b8": {
+      "nodeId": "zylo-255ff000a9b8",
+      "filePath": "src/components/ui/scroll-area.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 15,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 17,
+        "column": 36
+      },
+      "kind": "container",
+      "tagName": "Viewport",
+      "capabilities": 247
+    },
+    "zylo-0fc418cfd772": {
+      "nodeId": "zylo-0fc418cfd772",
+      "filePath": "src/components/ui/scroll-area.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 18,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 18,
+        "column": 18
+      },
+      "kind": "container",
+      "tagName": "ScrollBar",
+      "capabilities": 247
+    },
+    "zylo-0411ce31e492": {
+      "nodeId": "zylo-0411ce31e492",
+      "filePath": "src/components/ui/scroll-area.tsx",
+      "astPathIndex": 3,
+      "locStart": {
+        "line": 19,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 19,
+        "column": 35
+      },
+      "kind": "container",
+      "tagName": "Corner",
+      "capabilities": 247
+    },
+    "zylo-c1f1ee4a7e21": {
+      "nodeId": "zylo-c1f1ee4a7e21",
+      "filePath": "src/components/ui/scroll-area.tsx",
+      "astPathIndex": 4,
+      "locStart": {
+        "line": 28,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 42,
+        "column": 45
+      },
+      "kind": "container",
+      "tagName": "ScrollAreaScrollbar",
+      "capabilities": 247
+    },
+    "zylo-8ec50e2af612": {
+      "nodeId": "zylo-8ec50e2af612",
+      "filePath": "src/components/ui/scroll-area.tsx",
+      "astPathIndex": 5,
+      "locStart": {
+        "line": 41,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 41,
+        "column": 95
+      },
+      "kind": "container",
+      "tagName": "ScrollAreaThumb",
+      "capabilities": 247
+    },
+    "zylo-0d2a46a27d6d": {
+      "nodeId": "zylo-0d2a46a27d6d",
+      "filePath": "src/components/ui/select.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 17,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 29,
+        "column": 29
+      },
+      "kind": "container",
+      "tagName": "Trigger",
+      "capabilities": 247
+    },
+    "zylo-70aa554a2a0e": {
+      "nodeId": "zylo-70aa554a2a0e",
+      "filePath": "src/components/ui/select.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 26,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 28,
+        "column": 28
+      },
+      "kind": "icon",
+      "tagName": "Icon",
+      "capabilities": 86
+    },
+    "zylo-e8a7f7e47fce": {
+      "nodeId": "zylo-e8a7f7e47fce",
+      "filePath": "src/components/ui/select.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 27,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 27,
+        "column": 53
+      },
+      "kind": "icon",
+      "tagName": "ChevronDown",
+      "capabilities": 86
+    },
+    "zylo-8df93f6cb876": {
+      "nodeId": "zylo-8df93f6cb876",
+      "filePath": "src/components/ui/select.tsx",
+      "astPathIndex": 3,
+      "locStart": {
+        "line": 37,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 46,
+        "column": 36
+      },
+      "kind": "button",
+      "tagName": "ScrollUpButton",
+      "capabilities": 126
+    },
+    "zylo-c71ed5217fdb": {
+      "nodeId": "zylo-c71ed5217fdb",
+      "filePath": "src/components/ui/select.tsx",
+      "astPathIndex": 4,
+      "locStart": {
+        "line": 45,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 45,
+        "column": 38
+      },
+      "kind": "icon",
+      "tagName": "ChevronUp",
+      "capabilities": 86
+    },
+    "zylo-db9c54200c46": {
+      "nodeId": "zylo-db9c54200c46",
+      "filePath": "src/components/ui/select.tsx",
+      "astPathIndex": 5,
+      "locStart": {
+        "line": 54,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 63,
+        "column": 38
+      },
+      "kind": "button",
+      "tagName": "ScrollDownButton",
+      "capabilities": 126
+    },
+    "zylo-6cf8ac797a5c": {
+      "nodeId": "zylo-6cf8ac797a5c",
+      "filePath": "src/components/ui/select.tsx",
+      "astPathIndex": 6,
+      "locStart": {
+        "line": 62,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 62,
+        "column": 40
+      },
+      "kind": "icon",
+      "tagName": "ChevronDown",
+      "capabilities": 86
+    },
+    "zylo-13d6d46b66a1": {
+      "nodeId": "zylo-13d6d46b66a1",
+      "filePath": "src/components/ui/select.tsx",
+      "astPathIndex": 7,
+      "locStart": {
+        "line": 72,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 96,
+        "column": 28
+      },
+      "kind": "container",
+      "tagName": "Portal",
+      "capabilities": 247
+    },
+    "zylo-ef6ac25d089d": {
+      "nodeId": "zylo-ef6ac25d089d",
+      "filePath": "src/components/ui/select.tsx",
+      "astPathIndex": 8,
+      "locStart": {
+        "line": 73,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 95,
+        "column": 31
+      },
+      "kind": "container",
+      "tagName": "Content",
+      "capabilities": 247
+    },
+    "zylo-3b7566b062df": {
+      "nodeId": "zylo-3b7566b062df",
+      "filePath": "src/components/ui/select.tsx",
+      "astPathIndex": 9,
+      "locStart": {
+        "line": 84,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 84,
+        "column": 31
+      },
+      "kind": "button",
+      "tagName": "SelectScrollUpButton",
+      "capabilities": 126
+    },
+    "zylo-688cccc43775": {
+      "nodeId": "zylo-688cccc43775",
+      "filePath": "src/components/ui/select.tsx",
+      "astPathIndex": 10,
+      "locStart": {
+        "line": 85,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 93,
+        "column": 34
+      },
+      "kind": "container",
+      "tagName": "Viewport",
+      "capabilities": 247
+    },
+    "zylo-af928421d08a": {
+      "nodeId": "zylo-af928421d08a",
+      "filePath": "src/components/ui/select.tsx",
+      "astPathIndex": 11,
+      "locStart": {
+        "line": 94,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 94,
+        "column": 33
+      },
+      "kind": "button",
+      "tagName": "SelectScrollDownButton",
+      "capabilities": 126
+    },
+    "zylo-153795d0a233": {
+      "nodeId": "zylo-153795d0a233",
+      "filePath": "src/components/ui/select.tsx",
+      "astPathIndex": 12,
+      "locStart": {
+        "line": 104,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 108,
+        "column": 5
+      },
+      "kind": "text",
+      "tagName": "Label",
+      "capabilities": 282
+    },
+    "zylo-5e465bb5cef8": {
+      "nodeId": "zylo-5e465bb5cef8",
+      "filePath": "src/components/ui/select.tsx",
+      "astPathIndex": 13,
+      "locStart": {
+        "line": 116,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 131,
+        "column": 26
+      },
+      "kind": "container",
+      "tagName": "Item",
+      "capabilities": 247
+    },
+    "zylo-bfeb8b402055": {
+      "nodeId": "zylo-bfeb8b402055",
+      "filePath": "src/components/ui/select.tsx",
+      "astPathIndex": 14,
+      "locStart": {
+        "line": 124,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 128,
+        "column": 12
+      },
+      "kind": "text",
+      "tagName": "span",
+      "capabilities": 282
+    },
+    "zylo-77ff5bf951f2": {
+      "nodeId": "zylo-77ff5bf951f2",
+      "filePath": "src/components/ui/select.tsx",
+      "astPathIndex": 15,
+      "locStart": {
+        "line": 125,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 127,
+        "column": 39
+      },
+      "kind": "container",
+      "tagName": "ItemIndicator",
+      "capabilities": 247
+    },
+    "zylo-2054573f37d8": {
+      "nodeId": "zylo-2054573f37d8",
+      "filePath": "src/components/ui/select.tsx",
+      "astPathIndex": 16,
+      "locStart": {
+        "line": 126,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 126,
+        "column": 38
+      },
+      "kind": "icon",
+      "tagName": "Check",
+      "capabilities": 86
+    },
+    "zylo-1fd00383548f": {
+      "nodeId": "zylo-1fd00383548f",
+      "filePath": "src/components/ui/select.tsx",
+      "astPathIndex": 17,
+      "locStart": {
+        "line": 130,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 130,
+        "column": 68
+      },
+      "kind": "text",
+      "tagName": "ItemText",
+      "capabilities": 282
+    },
+    "zylo-0347b6679fd1": {
+      "nodeId": "zylo-0347b6679fd1",
+      "filePath": "src/components/ui/select.tsx",
+      "astPathIndex": 18,
+      "locStart": {
+        "line": 139,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 143,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "Separator",
+      "capabilities": 247
+    },
+    "zylo-900c4fb0a878": {
+      "nodeId": "zylo-900c4fb0a878",
+      "filePath": "src/components/ui/separator.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 14,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 24,
+        "column": 7
+      },
+      "kind": "container",
+      "tagName": "Root",
+      "capabilities": 247
+    },
+    "zylo-a9518a1d99dc": {
+      "nodeId": "zylo-a9518a1d99dc",
+      "filePath": "src/components/ui/sheet.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 20,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 27,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "Overlay",
+      "capabilities": 247
+    },
+    "zylo-48b601229ddc": {
+      "nodeId": "zylo-48b601229ddc",
+      "filePath": "src/components/ui/sheet.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 58,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 71,
+        "column": 17
+      },
+      "kind": "container",
+      "tagName": "SheetPortal",
+      "capabilities": 247
+    },
+    "zylo-da2882281e55": {
+      "nodeId": "zylo-da2882281e55",
+      "filePath": "src/components/ui/sheet.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 59,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 59,
+        "column": 21
+      },
+      "kind": "container",
+      "tagName": "SheetOverlay",
+      "capabilities": 247
+    },
+    "zylo-9c8c7c19ca9c": {
+      "nodeId": "zylo-9c8c7c19ca9c",
+      "filePath": "src/components/ui/sheet.tsx",
+      "astPathIndex": 3,
+      "locStart": {
+        "line": 60,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 70,
+        "column": 30
+      },
+      "kind": "container",
+      "tagName": "Content",
+      "capabilities": 247
+    },
+    "zylo-db2e27ff6998": {
+      "nodeId": "zylo-db2e27ff6998",
+      "filePath": "src/components/ui/sheet.tsx",
+      "astPathIndex": 4,
+      "locStart": {
+        "line": 66,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 69,
+        "column": 30
+      },
+      "kind": "container",
+      "tagName": "Close",
+      "capabilities": 247
+    },
+    "zylo-8f96f70e5ae0": {
+      "nodeId": "zylo-8f96f70e5ae0",
+      "filePath": "src/components/ui/sheet.tsx",
+      "astPathIndex": 5,
+      "locStart": {
+        "line": 67,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 67,
+        "column": 34
+      },
+      "kind": "icon",
+      "tagName": "X",
+      "capabilities": 86
+    },
+    "zylo-202c5abbbeb5": {
+      "nodeId": "zylo-202c5abbbeb5",
+      "filePath": "src/components/ui/sheet.tsx",
+      "astPathIndex": 6,
+      "locStart": {
+        "line": 68,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 68,
+        "column": 47
+      },
+      "kind": "text",
+      "tagName": "span",
+      "capabilities": 282
+    },
+    "zylo-78470d4a68df": {
+      "nodeId": "zylo-78470d4a68df",
+      "filePath": "src/components/ui/sheet.tsx",
+      "astPathIndex": 7,
+      "locStart": {
+        "line": 79,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 85,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "SheetHeader",
+      "capabilities": 247
+    },
+    "zylo-b054d5092296": {
+      "nodeId": "zylo-b054d5092296",
+      "filePath": "src/components/ui/sheet.tsx",
+      "astPathIndex": 8,
+      "locStart": {
+        "line": 93,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 99,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "SheetFooter",
+      "capabilities": 247
+    },
+    "zylo-4d1177a09a25": {
+      "nodeId": "zylo-4d1177a09a25",
+      "filePath": "src/components/ui/sheet.tsx",
+      "astPathIndex": 9,
+      "locStart": {
+        "line": 107,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 111,
+        "column": 5
+      },
+      "kind": "text",
+      "tagName": "Title",
+      "capabilities": 282
+    },
+    "zylo-40094a270816": {
+      "nodeId": "zylo-40094a270816",
+      "filePath": "src/components/ui/sheet.tsx",
+      "astPathIndex": 10,
+      "locStart": {
+        "line": 119,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 123,
+        "column": 5
+      },
+      "kind": "text",
+      "tagName": "Description",
+      "capabilities": 282
+    },
+    "zylo-bf893c1f55b1": {
+      "nodeId": "zylo-bf893c1f55b1",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 134,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 154,
+        "column": 33
+      },
+      "kind": "container",
+      "tagName": "Provider",
+      "capabilities": 247
+    },
+    "zylo-f72927382a3a": {
+      "nodeId": "zylo-f72927382a3a",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 135,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 153,
+        "column": 27
+      },
+      "kind": "container",
+      "tagName": "TooltipProvider",
+      "capabilities": 247
+    },
+    "zylo-f8ad69d25d9f": {
+      "nodeId": "zylo-f8ad69d25d9f",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 136,
+        "column": 11
+      },
+      "locEnd": {
+        "line": 152,
+        "column": 17
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-eda9af06c9ee": {
+      "nodeId": "zylo-eda9af06c9ee",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 3,
+      "locStart": {
+        "line": 183,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 192,
+        "column": 15
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-83eb84b7b259": {
+      "nodeId": "zylo-83eb84b7b259",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 4,
+      "locStart": {
+        "line": 198,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 212,
+        "column": 17
+      },
+      "kind": "container",
+      "tagName": "Sheet",
+      "capabilities": 247
+    },
+    "zylo-c30e812fd22a": {
+      "nodeId": "zylo-c30e812fd22a",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 5,
+      "locStart": {
+        "line": 199,
+        "column": 11
+      },
+      "locEnd": {
+        "line": 211,
+        "column": 26
+      },
+      "kind": "container",
+      "tagName": "SheetContent",
+      "capabilities": 247
+    },
+    "zylo-e630f88e747e": {
+      "nodeId": "zylo-e630f88e747e",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 6,
+      "locStart": {
+        "line": 210,
+        "column": 13
+      },
+      "locEnd": {
+        "line": 210,
+        "column": 74
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-f4ea870eba54": {
+      "nodeId": "zylo-f4ea870eba54",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 7,
+      "locStart": {
+        "line": 217,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 257,
+        "column": 13
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-310e7b25c8b4": {
+      "nodeId": "zylo-310e7b25c8b4",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 8,
+      "locStart": {
+        "line": 226,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 235,
+        "column": 11
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-623acc9742c9": {
+      "nodeId": "zylo-623acc9742c9",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 9,
+      "locStart": {
+        "line": 236,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 256,
+        "column": 15
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-525b935637f7": {
+      "nodeId": "zylo-525b935637f7",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 10,
+      "locStart": {
+        "line": 250,
+        "column": 11
+      },
+      "locEnd": {
+        "line": 255,
+        "column": 17
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-90ac87b17c56": {
+      "nodeId": "zylo-90ac87b17c56",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 11,
+      "locStart": {
+        "line": 270,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 284,
+        "column": 14
+      },
+      "kind": "button",
+      "tagName": "Button",
+      "capabilities": 126
+    },
+    "zylo-61b5a8c3f624": {
+      "nodeId": "zylo-61b5a8c3f624",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 12,
+      "locStart": {
+        "line": 282,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 282,
+        "column": 20
+      },
+      "kind": "icon",
+      "tagName": "PanelLeft",
+      "capabilities": 86
+    },
+    "zylo-e216b94c8471": {
+      "nodeId": "zylo-e216b94c8471",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 13,
+      "locStart": {
+        "line": 283,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 283,
+        "column": 54
+      },
+      "kind": "text",
+      "tagName": "span",
+      "capabilities": 282
+    },
+    "zylo-9ba3002dc7a6": {
+      "nodeId": "zylo-9ba3002dc7a6",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 14,
+      "locStart": {
+        "line": 296,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 313,
+        "column": 7
+      },
+      "kind": "button",
+      "tagName": "button",
+      "capabilities": 126
+    },
+    "zylo-6fa06ae5ae3a": {
+      "nodeId": "zylo-6fa06ae5ae3a",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 15,
+      "locStart": {
+        "line": 323,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 331,
+        "column": 7
+      },
+      "kind": "container",
+      "tagName": "main",
+      "capabilities": 247
+    },
+    "zylo-b71cc9c142cb": {
+      "nodeId": "zylo-b71cc9c142cb",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 16,
+      "locStart": {
+        "line": 341,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 349,
+        "column": 7
+      },
+      "kind": "input",
+      "tagName": "Input",
+      "capabilities": 63
+    },
+    "zylo-5c3c078b5cdb": {
+      "nodeId": "zylo-5c3c078b5cdb",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 17,
+      "locStart": {
+        "line": 359,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 364,
+        "column": 7
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-5b17e9965951": {
+      "nodeId": "zylo-5b17e9965951",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 18,
+      "locStart": {
+        "line": 374,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 379,
+        "column": 7
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-6de7095d52c9": {
+      "nodeId": "zylo-6de7095d52c9",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 19,
+      "locStart": {
+        "line": 389,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 394,
+        "column": 7
+      },
+      "kind": "container",
+      "tagName": "Separator",
+      "capabilities": 247
+    },
+    "zylo-e1ba9cc2e19a": {
+      "nodeId": "zylo-e1ba9cc2e19a",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 20,
+      "locStart": {
+        "line": 404,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 412,
+        "column": 7
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-6a84d621f23b": {
+      "nodeId": "zylo-6a84d621f23b",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 21,
+      "locStart": {
+        "line": 422,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 427,
+        "column": 7
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-19386f2dad6d": {
+      "nodeId": "zylo-19386f2dad6d",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 22,
+      "locStart": {
+        "line": 439,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 448,
+        "column": 7
+      },
+      "kind": "container",
+      "tagName": "Comp",
+      "capabilities": 247
+    },
+    "zylo-bbafa03dda55": {
+      "nodeId": "zylo-bbafa03dda55",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 23,
+      "locStart": {
+        "line": 460,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 471,
+        "column": 7
+      },
+      "kind": "container",
+      "tagName": "Comp",
+      "capabilities": 247
+    },
+    "zylo-45f8214a53f1": {
+      "nodeId": "zylo-45f8214a53f1",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 24,
+      "locStart": {
+        "line": 480,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 485,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-33bcb67d9938": {
+      "nodeId": "zylo-33bcb67d9938",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 25,
+      "locStart": {
+        "line": 493,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 498,
+        "column": 5
+      },
+      "kind": "list",
+      "tagName": "ul",
+      "capabilities": 59
+    },
+    "zylo-e6e8f7d2a9cc": {
+      "nodeId": "zylo-e6e8f7d2a9cc",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 26,
+      "locStart": {
+        "line": 506,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 511,
+        "column": 5
+      },
+      "kind": "list",
+      "tagName": "li",
+      "capabilities": 59
+    },
+    "zylo-a1cd7d019b29": {
+      "nodeId": "zylo-a1cd7d019b29",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 27,
+      "locStart": {
+        "line": 561,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 568,
+        "column": 9
+      },
+      "kind": "container",
+      "tagName": "Comp",
+      "capabilities": 247
+    },
+    "zylo-8ebc5dcc5d04": {
+      "nodeId": "zylo-8ebc5dcc5d04",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 28,
+      "locStart": {
+        "line": 582,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 590,
+        "column": 17
+      },
+      "kind": "container",
+      "tagName": "Tooltip",
+      "capabilities": 247
+    },
+    "zylo-a0490c9abce5": {
+      "nodeId": "zylo-a0490c9abce5",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 29,
+      "locStart": {
+        "line": 583,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 583,
+        "column": 58
+      },
+      "kind": "container",
+      "tagName": "TooltipTrigger",
+      "capabilities": 247
+    },
+    "zylo-ca28d292cfec": {
+      "nodeId": "zylo-ca28d292cfec",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 30,
+      "locStart": {
+        "line": 584,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 589,
+        "column": 11
+      },
+      "kind": "container",
+      "tagName": "TooltipContent",
+      "capabilities": 247
+    },
+    "zylo-46209b705bde": {
+      "nodeId": "zylo-46209b705bde",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 31,
+      "locStart": {
+        "line": 606,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 622,
+        "column": 7
+      },
+      "kind": "container",
+      "tagName": "Comp",
+      "capabilities": 247
+    },
+    "zylo-8517e7654439": {
+      "nodeId": "zylo-8517e7654439",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 32,
+      "locStart": {
+        "line": 631,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 644,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-df7128cd0029": {
+      "nodeId": "zylo-df7128cd0029",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 33,
+      "locStart": {
+        "line": 660,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 681,
+        "column": 11
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-5aaa9bfa3c64": {
+      "nodeId": "zylo-5aaa9bfa3c64",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 34,
+      "locStart": {
+        "line": 667,
+        "column": 9
+      },
+      "locEnd": {
+        "line": 670,
+        "column": 11
+      },
+      "kind": "container",
+      "tagName": "Skeleton",
+      "capabilities": 247
+    },
+    "zylo-2e12608e5d86": {
+      "nodeId": "zylo-2e12608e5d86",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 35,
+      "locStart": {
+        "line": 672,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 680,
+        "column": 9
+      },
+      "kind": "container",
+      "tagName": "Skeleton",
+      "capabilities": 247
+    },
+    "zylo-d8e26e8f3aed": {
+      "nodeId": "zylo-d8e26e8f3aed",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 36,
+      "locStart": {
+        "line": 690,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 699,
+        "column": 5
+      },
+      "kind": "list",
+      "tagName": "ul",
+      "capabilities": 59
+    },
+    "zylo-99feeefe0afd": {
+      "nodeId": "zylo-99feeefe0afd",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 37,
+      "locStart": {
+        "line": 706,
+        "column": 26
+      },
+      "locEnd": {
+        "line": 706,
+        "column": 53
+      },
+      "kind": "list",
+      "tagName": "li",
+      "capabilities": 59
+    },
+    "zylo-5c5769901df4": {
+      "nodeId": "zylo-5c5769901df4",
+      "filePath": "src/components/ui/sidebar.tsx",
+      "astPathIndex": 38,
+      "locStart": {
+        "line": 720,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 734,
+        "column": 7
+      },
+      "kind": "container",
+      "tagName": "Comp",
+      "capabilities": 247
+    },
+    "zylo-6cbf3d2a8479": {
+      "nodeId": "zylo-6cbf3d2a8479",
+      "filePath": "src/components/ui/skeleton.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 8,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 11,
+        "column": 7
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "Skeleton",
+      "capabilities": 247
+    },
+    "zylo-4683f3a40eb0": {
+      "nodeId": "zylo-4683f3a40eb0",
+      "filePath": "src/components/ui/slider.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 10,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 22,
+        "column": 26
+      },
+      "kind": "container",
+      "tagName": "Root",
+      "capabilities": 247
+    },
+    "zylo-b781e4a88f51": {
+      "nodeId": "zylo-b781e4a88f51",
+      "filePath": "src/components/ui/slider.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 18,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 20,
+        "column": 29
+      },
+      "kind": "container",
+      "tagName": "Track",
+      "capabilities": 247
+    },
+    "zylo-d74c28af5e5e": {
+      "nodeId": "zylo-d74c28af5e5e",
+      "filePath": "src/components/ui/slider.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 19,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 19,
+        "column": 71
+      },
+      "kind": "input",
+      "tagName": "Range",
+      "capabilities": 63
+    },
+    "zylo-93978b288f31": {
+      "nodeId": "zylo-93978b288f31",
+      "filePath": "src/components/ui/slider.tsx",
+      "astPathIndex": 3,
+      "locStart": {
+        "line": 21,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 21,
+        "column": 297
+      },
+      "kind": "container",
+      "tagName": "Thumb",
+      "capabilities": 247
+    },
+    "zylo-87b156f787d5": {
+      "nodeId": "zylo-87b156f787d5",
+      "filePath": "src/components/ui/sonner.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 12,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 27,
+        "column": 7
+      },
+      "kind": "container",
+      "tagName": "Sonner",
+      "componentName": "Toaster",
+      "capabilities": 247
+    },
+    "zylo-9d01919874ac": {
+      "nodeId": "zylo-9d01919874ac",
+      "filePath": "src/components/ui/switch.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 10,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 23,
+        "column": 27
+      },
+      "kind": "container",
+      "tagName": "Root",
+      "capabilities": 247
+    },
+    "zylo-06582db7dde2": {
+      "nodeId": "zylo-06582db7dde2",
+      "filePath": "src/components/ui/switch.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 18,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 22,
+        "column": 7
+      },
+      "kind": "container",
+      "tagName": "Thumb",
+      "capabilities": 247
+    },
+    "zylo-031c766badd6": {
+      "nodeId": "zylo-031c766badd6",
+      "filePath": "src/components/ui/table.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 9,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 15,
+        "column": 9
+      },
+      "kind": "container",
+      "tagName": "div",
+      "capabilities": 247
+    },
+    "zylo-58f4b7a7e581": {
+      "nodeId": "zylo-58f4b7a7e581",
+      "filePath": "src/components/ui/table.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 10,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 14,
+        "column": 7
+      },
+      "kind": "container",
+      "tagName": "table",
+      "capabilities": 247
+    },
+    "zylo-a65a55148a63": {
+      "nodeId": "zylo-a65a55148a63",
+      "filePath": "src/components/ui/table.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 23,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 23,
+        "column": 78
+      },
+      "kind": "container",
+      "tagName": "thead",
+      "capabilities": 247
+    },
+    "zylo-330aada65598": {
+      "nodeId": "zylo-330aada65598",
+      "filePath": "src/components/ui/table.tsx",
+      "astPathIndex": 3,
+      "locStart": {
+        "line": 31,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 35,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "tbody",
+      "capabilities": 247
+    },
+    "zylo-2a6079d72b66": {
+      "nodeId": "zylo-2a6079d72b66",
+      "filePath": "src/components/ui/table.tsx",
+      "astPathIndex": 4,
+      "locStart": {
+        "line": 43,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 50,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "tfoot",
+      "capabilities": 247
+    },
+    "zylo-b4dc49d9eee5": {
+      "nodeId": "zylo-b4dc49d9eee5",
+      "filePath": "src/components/ui/table.tsx",
+      "astPathIndex": 5,
+      "locStart": {
+        "line": 58,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 65,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "tr",
+      "capabilities": 247
+    },
+    "zylo-e18ab1369e13": {
+      "nodeId": "zylo-e18ab1369e13",
+      "filePath": "src/components/ui/table.tsx",
+      "astPathIndex": 6,
+      "locStart": {
+        "line": 73,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 80,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "th",
+      "capabilities": 247
+    },
+    "zylo-d24631d57269": {
+      "nodeId": "zylo-d24631d57269",
+      "filePath": "src/components/ui/table.tsx",
+      "astPathIndex": 7,
+      "locStart": {
+        "line": 88,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 92,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "td",
+      "capabilities": 247
+    },
+    "zylo-b340fce85541": {
+      "nodeId": "zylo-b340fce85541",
+      "filePath": "src/components/ui/table.tsx",
+      "astPathIndex": 8,
+      "locStart": {
+        "line": 100,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 104,
+        "column": 5
+      },
+      "kind": "text",
+      "tagName": "caption",
+      "capabilities": 282
+    },
+    "zylo-e8b61e882ef7": {
+      "nodeId": "zylo-e8b61e882ef7",
+      "filePath": "src/components/ui/tabs.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 12,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 19,
+        "column": 5
+      },
+      "kind": "list",
+      "tagName": "List",
+      "capabilities": 59
+    },
+    "zylo-b8a1220d418c": {
+      "nodeId": "zylo-b8a1220d418c",
+      "filePath": "src/components/ui/tabs.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 27,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 34,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "Trigger",
+      "capabilities": 247
+    },
+    "zylo-9a9e615197d0": {
+      "nodeId": "zylo-9a9e615197d0",
+      "filePath": "src/components/ui/tabs.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 42,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 49,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "Content",
+      "capabilities": 247
+    },
+    "zylo-7b1bc6895ee4": {
+      "nodeId": "zylo-7b1bc6895ee4",
+      "filePath": "src/components/ui/textarea.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 10,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 17,
+        "column": 9
+      },
+      "kind": "input",
+      "tagName": "textarea",
+      "capabilities": 63
+    },
+    "zylo-d41146b129d1": {
+      "nodeId": "zylo-d41146b129d1",
+      "filePath": "src/components/ui/toast.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 14,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 21,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "Viewport",
+      "capabilities": 247
+    },
+    "zylo-8e3e99edda77": {
+      "nodeId": "zylo-8e3e99edda77",
+      "filePath": "src/components/ui/toast.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 47,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 51,
+        "column": 7
+      },
+      "kind": "container",
+      "tagName": "Root",
+      "capabilities": 247
+    },
+    "zylo-42c041ed3d55": {
+      "nodeId": "zylo-42c041ed3d55",
+      "filePath": "src/components/ui/toast.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 60,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 67,
+        "column": 5
+      },
+      "kind": "button",
+      "tagName": "Action",
+      "capabilities": 126
+    },
+    "zylo-fb2e86310db7": {
+      "nodeId": "zylo-fb2e86310db7",
+      "filePath": "src/components/ui/toast.tsx",
+      "astPathIndex": 3,
+      "locStart": {
+        "line": 75,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 85,
+        "column": 27
+      },
+      "kind": "container",
+      "tagName": "Close",
+      "capabilities": 247
+    },
+    "zylo-f8c023ccd52a": {
+      "nodeId": "zylo-f8c023ccd52a",
+      "filePath": "src/components/ui/toast.tsx",
+      "astPathIndex": 4,
+      "locStart": {
+        "line": 84,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 84,
+        "column": 30
+      },
+      "kind": "icon",
+      "tagName": "X",
+      "capabilities": 86
+    },
+    "zylo-3f108009c602": {
+      "nodeId": "zylo-3f108009c602",
+      "filePath": "src/components/ui/toast.tsx",
+      "astPathIndex": 5,
+      "locStart": {
+        "line": 93,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 97,
+        "column": 5
+      },
+      "kind": "text",
+      "tagName": "Title",
+      "capabilities": 282
+    },
+    "zylo-adc2402d1d30": {
+      "nodeId": "zylo-adc2402d1d30",
+      "filePath": "src/components/ui/toast.tsx",
+      "astPathIndex": 6,
+      "locStart": {
+        "line": 105,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 109,
+        "column": 5
+      },
+      "kind": "text",
+      "tagName": "Description",
+      "capabilities": 282
+    },
+    "zylo-9f70fbd8a197": {
+      "nodeId": "zylo-9f70fbd8a197",
+      "filePath": "src/components/ui/toaster.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 17,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 33,
+        "column": 21
+      },
+      "kind": "container",
+      "tagName": "ToastProvider",
+      "componentName": "Toaster",
+      "capabilities": 247
+    },
+    "zylo-67373530efb0": {
+      "nodeId": "zylo-67373530efb0",
+      "filePath": "src/components/ui/toaster.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 20,
+        "column": 11
+      },
+      "locEnd": {
+        "line": 29,
+        "column": 19
+      },
+      "kind": "container",
+      "tagName": "Toast",
+      "componentName": "Toaster",
+      "capabilities": 247
+    },
+    "zylo-1e59376bb41f": {
+      "nodeId": "zylo-1e59376bb41f",
+      "filePath": "src/components/ui/toaster.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 21,
+        "column": 13
+      },
+      "locEnd": {
+        "line": 26,
+        "column": 19
+      },
+      "kind": "container",
+      "tagName": "div",
+      "componentName": "Toaster",
+      "capabilities": 247
+    },
+    "zylo-e9c5833cda63": {
+      "nodeId": "zylo-e9c5833cda63",
+      "filePath": "src/components/ui/toaster.tsx",
+      "astPathIndex": 3,
+      "locStart": {
+        "line": 22,
+        "column": 25
+      },
+      "locEnd": {
+        "line": 22,
+        "column": 57
+      },
+      "kind": "container",
+      "tagName": "ToastTitle",
+      "componentName": "Toaster",
+      "capabilities": 247
+    },
+    "zylo-210ea4663220": {
+      "nodeId": "zylo-210ea4663220",
+      "filePath": "src/components/ui/toaster.tsx",
+      "astPathIndex": 4,
+      "locStart": {
+        "line": 24,
+        "column": 17
+      },
+      "locEnd": {
+        "line": 24,
+        "column": 67
+      },
+      "kind": "container",
+      "tagName": "ToastDescription",
+      "componentName": "Toaster",
+      "capabilities": 247
+    },
+    "zylo-5b1236c3b241": {
+      "nodeId": "zylo-5b1236c3b241",
+      "filePath": "src/components/ui/toaster.tsx",
+      "astPathIndex": 5,
+      "locStart": {
+        "line": 28,
+        "column": 13
+      },
+      "locEnd": {
+        "line": 28,
+        "column": 27
+      },
+      "kind": "container",
+      "tagName": "ToastClose",
+      "componentName": "Toaster",
+      "capabilities": 247
+    },
+    "zylo-238f4c26c4a5": {
+      "nodeId": "zylo-238f4c26c4a5",
+      "filePath": "src/components/ui/toaster.tsx",
+      "astPathIndex": 6,
+      "locStart": {
+        "line": 32,
+        "column": 7
+      },
+      "locEnd": {
+        "line": 32,
+        "column": 24
+      },
+      "kind": "container",
+      "tagName": "ToastViewport",
+      "componentName": "Toaster",
+      "capabilities": 247
+    },
+    "zylo-4c0beda11062": {
+      "nodeId": "zylo-4c0beda11062",
+      "filePath": "src/components/ui/toggle-group.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 20,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 28,
+        "column": 31
+      },
+      "kind": "container",
+      "tagName": "Root",
+      "capabilities": 247
+    },
+    "zylo-19aaec6cde0c": {
+      "nodeId": "zylo-19aaec6cde0c",
+      "filePath": "src/components/ui/toggle-group.tsx",
+      "astPathIndex": 1,
+      "locStart": {
+        "line": 25,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 27,
+        "column": 35
+      },
+      "kind": "container",
+      "tagName": "Provider",
+      "capabilities": 247
+    },
+    "zylo-e674aca6e2c7": {
+      "nodeId": "zylo-e674aca6e2c7",
+      "filePath": "src/components/ui/toggle-group.tsx",
+      "astPathIndex": 2,
+      "locStart": {
+        "line": 41,
+        "column": 5
+      },
+      "locEnd": {
+        "line": 53,
+        "column": 33
+      },
+      "kind": "container",
+      "tagName": "Item",
+      "capabilities": 247
+    },
+    "zylo-5579d42792e9": {
+      "nodeId": "zylo-5579d42792e9",
+      "filePath": "src/components/ui/toggle.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 34,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 38,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "Root",
+      "capabilities": 247
+    },
+    "zylo-a17c8b7071a4": {
+      "nodeId": "zylo-a17c8b7071a4",
+      "filePath": "src/components/ui/tooltip.tsx",
+      "astPathIndex": 0,
+      "locStart": {
+        "line": 16,
+        "column": 3
+      },
+      "locEnd": {
+        "line": 24,
+        "column": 5
+      },
+      "kind": "container",
+      "tagName": "Content",
+      "capabilities": 247
+    }
+  }
+}
