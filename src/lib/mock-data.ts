@@ -558,3 +558,75 @@ export function getStatusColor(status: TransactionStatus): string {
       return 'text-gray-400';
   }
 }
+
+// ===== GAME CONTROL SETTINGS =====
+
+export interface GameControlSettings {
+  gameType: GameType;
+  winRate: number; // 0-100 percentage
+  isActive: boolean;
+  lastUpdated: string;
+  updatedBy: string;
+}
+
+export const mockGameControls: GameControlSettings[] = [
+  {
+    gameType: 'aviator',
+    winRate: 45, // 45% win rate for players
+    isActive: true,
+    lastUpdated: '2025-01-26T10:00:00Z',
+    updatedBy: 'admin',
+  },
+  {
+    gameType: 'plinko',
+    winRate: 48, // 48% win rate for players
+    isActive: true,
+    lastUpdated: '2025-01-26T10:00:00Z',
+    updatedBy: 'admin',
+  },
+  {
+    gameType: 'baccarat',
+    winRate: 49, // 49% win rate for players
+    isActive: true,
+    lastUpdated: '2025-01-26T10:00:00Z',
+    updatedBy: 'admin',
+  },
+  {
+    gameType: 'wingo',
+    winRate: 33, // 33% win rate (1 out of 3 colors)
+    isActive: true,
+    lastUpdated: '2025-01-26T10:00:00Z',
+    updatedBy: 'admin',
+  },
+  {
+    gameType: 'dragon-tiger',
+    winRate: 50, // 50% win rate (even game)
+    isActive: true,
+    lastUpdated: '2025-01-26T10:00:00Z',
+    updatedBy: 'admin',
+  },
+  {
+    gameType: 'cricket',
+    winRate: 47, // 47% win rate for players
+    isActive: true,
+    lastUpdated: '2025-01-26T10:00:00Z',
+    updatedBy: 'admin',
+  },
+];
+
+// Helper function to get game control settings
+export function getGameControl(gameType: GameType): GameControlSettings | undefined {
+  return mockGameControls.find(control => control.gameType === gameType);
+}
+
+// Helper function to determine game outcome based on win rate
+export function shouldPlayerWin(gameType: GameType): boolean {
+  const control = getGameControl(gameType);
+  if (!control || !control.isActive) {
+    // Default 50% if no control found
+    return Math.random() < 0.5;
+  }
+
+  // Return true if random number is less than win rate percentage
+  return Math.random() * 100 < control.winRate;
+}
