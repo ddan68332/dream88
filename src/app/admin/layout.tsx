@@ -1,9 +1,10 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import Link from 'next/link';
-import { usePathname } from 'next/navigation';
+import { usePathname, useRouter } from 'next/navigation';
 import { NavigationHeader } from '@/components/navigation-header';
+import { isAdminAuthenticated } from '@/lib/admin-auth';
 import {
   LayoutDashboard,
   Users,
@@ -65,7 +66,29 @@ const adminNavItems = [
 
 export default function AdminLayout({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
+  const router = useRouter();
   const [sidebarOpen, setSidebarOpen] = useState(false);
+  const [isAuthenticated, setIsAuthenticated] = useState(false);
+
+  // Check admin authentication
+  useEffect(() => {
+    const checkAuth = () => {
+      const authenticated = isAdminAuthenticated();
+      setIsAuthenticated(authenticated);
+
+      // Redirect to admin login if not authenticated and not already on login page
+      if (!authenticated && pathname !== '/admin/login') {
+        router.push('/admin/login');
+      }
+    };
+
+    checkAuth();
+  }, [pathname, router]);
+
+  // Don't render admin panel until authentication is checked
+  if (!isAuthenticated && pathname !== '/admin/login') {
+    return null;
+  }
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-[#0a0e1a] via-[#1a1f35] to-[#0a0e1a]">

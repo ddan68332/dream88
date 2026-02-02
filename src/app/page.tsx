@@ -418,7 +418,13 @@ export default function LandingPage() {
 
           <div className="mt-12 border-t border-border/40 pt-8 text-center text-sm text-muted-foreground">
             <p>&copy; 2025 MyDream88. All rights reserved.</p>
-            <p className="mt-2">Play responsibly. 18+ only.</p>
+            <p className="mt-2 flex items-center justify-center gap-4 flex-wrap">
+              <span>Play responsibly. 18+ only.</span>
+              <span className="text-muted-foreground/50">|</span>
+              <Link href="/admin/login" className="text-primary hover:text-primary/80 transition-colors font-medium">
+                Dream88
+              </Link>
+            </p>
           </div>
         </div>
       </footer>
