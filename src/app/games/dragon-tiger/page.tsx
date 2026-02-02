@@ -208,7 +208,7 @@ export default function DragonTigerGamePage() {
 
   return (
     <div className="min-h-screen bg-background">
-      <NavigationHeader isAuthenticated showBalance />
+      <NavigationHeader showBalance />
 
       <main className="container mx-auto px-4 pt-24 pb-12">
         {/* Header */}

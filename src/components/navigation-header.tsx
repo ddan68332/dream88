@@ -32,14 +32,21 @@ import {
 } from 'lucide-react';
 import { formatCurrency, mockCurrentUser } from '@/lib/mock-data';
 import { useState } from 'react';
+import { useAuth } from '@/contexts/auth-context';
 
 interface NavigationHeaderProps {
-  isAuthenticated?: boolean;
   showBalance?: boolean;
 }
 
-export function NavigationHeader({ isAuthenticated = false, showBalance = true }: NavigationHeaderProps) {
+export function NavigationHeader({ showBalance = true }: NavigationHeaderProps) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const { user, signOut } = useAuth();
+  const isAuthenticated = !!user;
+
+  const handleSignOut = async () => {
+    await signOut();
+    setMobileMenuOpen(false);
+  };
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50 border-b border-border/40 bg-background/80 backdrop-blur-xl">
@@ -185,7 +192,7 @@ export function NavigationHeader({ isAuthenticated = false, showBalance = true }
                       Settings
                     </Link>
                   </DropdownMenuItem>
-                  <DropdownMenuItem className="cursor-pointer text-red-500">
+                  <DropdownMenuItem className="cursor-pointer text-red-500" onClick={handleSignOut}>
                     <LogOut className="mr-2 h-4 w-4" />
                     Log Out
                   </DropdownMenuItem>

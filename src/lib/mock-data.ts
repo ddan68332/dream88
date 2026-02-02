@@ -19,13 +19,18 @@ export interface User {
   name: string;
   email: string;
   phone: string;
+  mobile: string;
+  username: string;
   role: UserRole;
   balance: number;
   isAgent: boolean;
   agentCode?: string;
   referredBy?: string;
+  referralCode?: string;
+  vipLevel: string;
   createdAt: string;
   lastLogin: string;
+  joinedAt: string;
   kycStatus: 'not_required' | 'pending' | 'verified';
 }
 
@@ -68,7 +73,7 @@ export interface Transaction {
 }
 
 export type BonusType = 'signup' | 'deposit' | 'cashback' | 'login' | 'wager';
-export type BonusStatus = 'available' | 'claimed' | 'expired';
+export type BonusStatus = 'available' | 'active' | 'claimed' | 'expired';
 
 export interface Bonus {
   id: string;
@@ -78,7 +83,9 @@ export interface Bonus {
   amount: number;
   status: BonusStatus;
   expiresAt?: string;
-  requirements?: string;
+  requirements?: string[];
+  wagerRequirement: number;
+  expiryDays: number;
   claimedAt?: string;
 }
 
@@ -94,10 +101,12 @@ export interface AgentStats {
 export interface AgentReferral {
   id: string;
   name: string;
+  username: string;
   joinedAt: string;
   totalDeposit: number;
   totalBets: number;
   commission: number;
+  commissionEarned: number;
   isActive: boolean;
 }
 
@@ -137,11 +146,17 @@ export const mockCurrentUser: User = {
   name: 'Rajesh Kumar',
   email: 'rajesh.kumar@gmail.com',
   phone: '+91 98765 43210',
+  mobile: '9876543210',
+  username: 'rajeshk88',
   role: 'user',
   balance: 15420.50,
-  isAgent: false,
+  isAgent: true,
+  agentCode: 'AGENT-RK001',
+  referralCode: 'DREAM88RK',
+  vipLevel: 'Gold',
   createdAt: '2024-01-15T10:30:00Z',
   lastLogin: '2025-01-26T08:15:00Z',
+  joinedAt: '2024-01-15T10:30:00Z',
   kycStatus: 'not_required',
 };
 
@@ -150,12 +165,17 @@ export const mockAgentUser: User = {
   name: 'Priya Sharma',
   email: 'priya.agent@gmail.com',
   phone: '+91 98765 12345',
+  mobile: '9876512345',
+  username: 'priyasharma',
   role: 'agent',
   balance: 45680.75,
   isAgent: true,
   agentCode: 'AGENT-PS001',
+  referralCode: 'DREAM88PS',
+  vipLevel: 'Platinum',
   createdAt: '2023-11-20T14:20:00Z',
   lastLogin: '2025-01-26T09:00:00Z',
+  joinedAt: '2023-11-20T14:20:00Z',
   kycStatus: 'not_required',
 };
 
@@ -164,11 +184,15 @@ export const mockAdminUser: User = {
   name: 'Admin MyDream88',
   email: 'admin@mydream88.com',
   phone: '+91 99999 99999',
+  mobile: '9999999999',
+  username: 'admin',
   role: 'admin',
   balance: 0,
   isAgent: false,
+  vipLevel: 'Admin',
   createdAt: '2023-01-01T00:00:00Z',
   lastLogin: '2025-01-26T10:00:00Z',
+  joinedAt: '2023-01-01T00:00:00Z',
   kycStatus: 'not_required',
 };
 
@@ -331,7 +355,9 @@ export const mockBonuses: Bonus[] = [
     amount: 500,
     status: 'claimed',
     claimedAt: '2024-01-15T10:30:00Z',
-    requirements: 'Wagered 1x',
+    requirements: ['Sign up with a valid email', 'Verify your account'],
+    wagerRequirement: 1,
+    expiryDays: 30,
   },
   {
     id: 'bonus-002',
@@ -341,7 +367,9 @@ export const mockBonuses: Bonus[] = [
     amount: 5000,
     status: 'available',
     expiresAt: '2025-01-31T23:59:59Z',
-    requirements: 'Deposit minimum ₹1,000',
+    requirements: ['Deposit minimum ₹1,000', 'First deposit bonus'],
+    wagerRequirement: 5,
+    expiryDays: 30,
   },
   {
     id: 'bonus-003',
@@ -351,7 +379,9 @@ export const mockBonuses: Bonus[] = [
     amount: 750,
     status: 'available',
     expiresAt: '2025-01-28T23:59:59Z',
-    requirements: 'Total losses ≥ ₹5,000',
+    requirements: ['Total losses ≥ ₹5,000', 'Active player status'],
+    wagerRequirement: 3,
+    expiryDays: 7,
   },
   {
     id: 'bonus-004',
@@ -361,7 +391,9 @@ export const mockBonuses: Bonus[] = [
     amount: 250,
     status: 'available',
     expiresAt: '2025-01-26T23:59:59Z',
-    requirements: 'Login daily for 7 days',
+    requirements: ['Login daily for 7 days', 'No withdrawal in this period'],
+    wagerRequirement: 2,
+    expiryDays: 7,
   },
   {
     id: 'bonus-005',
@@ -369,8 +401,10 @@ export const mockBonuses: Bonus[] = [
     title: 'Wager Milestone',
     description: 'Bonus for reaching ₹50,000 total bets',
     amount: 2000,
-    status: 'available',
-    requirements: 'Total bets ≥ ₹50,000',
+    status: 'active',
+    requirements: ['Total bets ≥ ₹50,000', 'Across all games'],
+    wagerRequirement: 10,
+    expiryDays: 30,
   },
 ];
 
@@ -389,37 +423,45 @@ export const mockAgentReferrals: AgentReferral[] = [
   {
     id: 'ref-001',
     name: 'Amit Patel',
+    username: 'amitpatel',
     joinedAt: '2024-12-15T14:30:00Z',
     totalDeposit: 45000,
     totalBets: 123000,
     commission: 6150,
+    commissionEarned: 6150,
     isActive: true,
   },
   {
     id: 'ref-002',
     name: 'Sneha Reddy',
+    username: 'snehareddy',
     joinedAt: '2024-12-20T09:15:00Z',
     totalDeposit: 28000,
     totalBets: 67000,
     commission: 3350,
+    commissionEarned: 3350,
     isActive: true,
   },
   {
     id: 'ref-003',
     name: 'Vikram Singh',
+    username: 'vikramsingh',
     joinedAt: '2025-01-05T11:45:00Z',
     totalDeposit: 12000,
     totalBets: 24000,
     commission: 1200,
+    commissionEarned: 1200,
     isActive: true,
   },
   {
     id: 'ref-004',
     name: 'Anita Desai',
+    username: 'anitadesai',
     joinedAt: '2024-11-10T16:20:00Z',
     totalDeposit: 89000,
     totalBets: 234000,
     commission: 11700,
+    commissionEarned: 11700,
     isActive: false,
   },
 ];

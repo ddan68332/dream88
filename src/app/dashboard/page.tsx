@@ -40,7 +40,9 @@ import {
   getGameIcon,
 } from '@/lib/mock-data';
 
-export default function DashboardPage() {
+import { ProtectedRoute } from '@/components/protected-route';
+
+function DashboardContent() {
   // Filter recent transactions (last 5)
   const recentTransactions = mockTransactions.slice(0, 5);
 
@@ -60,7 +62,7 @@ export default function DashboardPage() {
 
   return (
     <div className="min-h-screen bg-background">
-      <NavigationHeader isAuthenticated showBalance />
+      <NavigationHeader showBalance />
 
       <main className="container mx-auto px-4 pt-24 pb-12">
         {/* Welcome Section */}
@@ -304,5 +306,13 @@ export default function DashboardPage() {
         </div>
       </main>
     </div>
+  );
+}
+
+export default function DashboardPage() {
+  return (
+    <ProtectedRoute>
+      <DashboardContent />
+    </ProtectedRoute>
   );
 }
