@@ -14,6 +14,12 @@ importers:
       '@hookform/resolvers':
         specifier: ^5.1.1
         version: 5.2.2(react-hook-form@7.71.1(react@19.1.0))
+      '@humanikio/auth-react':
+        specifier: ^0.1.0
+        version: 0.1.0(@supabase/supabase-js@2.91.1)(react@19.1.0)
+      '@humanikio/shared':
+        specifier: ^0.1.0
+        version: 0.1.0
       '@radix-ui/react-accordion':
         specifier: ^1.2.11
         version: 1.2.12(@types/react-dom@19.2.3(@types/react@19.2.9))(@types/react@19.2.9)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
@@ -291,6 +297,15 @@ packages:
   '@humanfs/node@0.16.7':
     resolution: {integrity: sha512-/zUx+yOsIrG4Y43Eh2peDeKCxlRt/gET6aHfaKpuq267qXdYDFViVHfMaLyygZOnl0kGWxFIgsBy8QFuTLUXEQ==}
     engines: {node: '>=18.18.0'}
+
+  '@humanikio/auth-react@0.1.0':
+    resolution: {integrity: sha512-7V5cpPFEnRhZfGYZlQMF8tyzSNkOtFX6IIT1g3guZzlm+SN6QehdEBK2rOTihrRtglKzoZTNoN99qBjf4vJSTQ==, tarball: https://npm.pkg.github.com/download/@humanikio/auth-react/0.1.0/0a682ace91c6a7431fb2f4c452a59b8b4914a4e1}
+    peerDependencies:
+      '@supabase/supabase-js': ^2.0.0
+      react: '>=18.0.0'
+
+  '@humanikio/shared@0.1.0':
+    resolution: {integrity: sha512-jI7C4CF1JM+BmjmObBFE5oNWsgDqoGi4dw97y0YSKy+iLMou1U5SGW85FyFXyEw5tpd8/QkBIxU0VZhtC/uF+g==, tarball: https://npm.pkg.github.com/download/@humanikio/shared/0.1.0/1a0bb7c3924b4aac313fe3cef260e3bef52e050d}
 
   '@humanwhocodes/module-importer@1.0.1':
     resolution: {integrity: sha512-bxveV4V8v5Yb4ncFTT3rPSgZBOpCkjfK0y4oVVVJwIuDVBRMDXrPyXRL988i5ap9m9bnyEEjWfm5WkBmtffLfA==}
@@ -3249,6 +3264,14 @@ snapshots:
     dependencies:
       '@humanfs/core': 0.19.1
       '@humanwhocodes/retry': 0.4.3
+
+  '@humanikio/auth-react@0.1.0(@supabase/supabase-js@2.91.1)(react@19.1.0)':
+    dependencies:
+      '@humanikio/shared': 0.1.0
+      '@supabase/supabase-js': 2.91.1
+      react: 19.1.0
+
+  '@humanikio/shared@0.1.0': {}
 
   '@humanwhocodes/module-importer@1.0.1': {}
 
