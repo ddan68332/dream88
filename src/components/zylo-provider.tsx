@@ -1,11 +1,20 @@
 'use client';
 
+import { ZyloProvider as ZyloAuthProvider } from '@humanikio/auth-react';
+import { ZyloConfig } from '@humanikio/shared';
+
 /**
- * Zylo Provider Placeholder
+ * Zylo Provider Wrapper
  *
- * This is a placeholder component. Auth will be injected at runtime.
+ * Wraps the app with ZyloProvider and provides auth context.
  */
 
+const config: ZyloConfig = {
+  projectId: process.env.NEXT_PUBLIC_PROJECT_ID || '',
+  features: {},
+  environment: (process.env.NODE_ENV as 'development' | 'production') || 'development',
+};
+
 export function ZyloProvider({ children }: { children: React.ReactNode }) {
-  return <>{children}</>;
+  return <ZyloAuthProvider config={config}>{children}</ZyloAuthProvider>;
 }

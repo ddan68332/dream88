@@ -6,15 +6,7 @@ import { QueryProvider } from "@/components/query-provider";
 import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
-import { ZyloProvider } from "@humanikio/auth-react";
-import type { ZyloConfig } from "@humanikio/shared";
-
-// Zylo auth configuration
-const zyloConfig: ZyloConfig = {
-  projectId: process.env.NEXT_PUBLIC_PROJECT_ID!,
-  features: {},
-  environment: (process.env.NODE_ENV as 'development' | 'production') || 'development',
-};
+import { ZyloProvider } from "@/components/zylo-provider";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -41,7 +33,7 @@ export default function RootLayout({
       <body
         className={`${inter.variable} font-sans antialiased`}
       >
-        <ZyloProvider config={zyloConfig}>
+        <ZyloProvider>
           <QueryProvider>
             <ThemeProvider
               attribute="class"
